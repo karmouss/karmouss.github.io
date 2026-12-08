@@ -1,0 +1,162 @@
+title_working: Pourquoi la Lune nous montre-t-elle toujours la même face ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - même
+  scene:
+    type: title
+    kicker: ELLE TOURNE ?
+    icon: moon
+    tint: neutral
+  text: La Lune tourne sur elle-même. Pourtant, on voit toujours la même face.
+  claims:
+  - C1
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: TOUJOURS PAREILLE
+    icon: moon
+    label: MÊMES CRATÈRES
+  text: Ses cratères et ses grandes taches sombres ne changent jamais de place.
+  claims:
+  - C2
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: ET SON DOS ?
+    icon: moon
+  text: Alors, comment peut-elle tourner sans jamais nous montrer son dos ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - Exactement
+  scene:
+    type: compare
+    kicker: MÊME DURÉE
+    vs_text: '='
+    left:
+      icon: moon
+      label: un tour sur elle-même
+      value: 27,3 jours
+      color: accent
+    right:
+      icon: earth
+      label: un tour de la Terre
+      value: 27,3 jours
+      color: cold
+  text: Elle fait un tour sur elle-même en 27,3 jours. Exactement le temps d'un tour de la Terre.
+  claims:
+  - C1
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: SYNCHRONISÉE
+    icon: moon
+    arrows:
+    - dir: down
+      label: face visible
+      color: accent
+      size: 0.5
+  text: 'Résultat : elle garde toujours la même face tournée vers nous.'
+  claims:
+  - C2
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE FREIN TERRESTRE
+    icon: earth
+    label: ROTATION FREINÉE
+  text: 'Ce n''est pas un hasard : dès sa jeunesse, la gravité de la Terre a freiné sa rotation.'
+  claims:
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: VERROUILLÉE
+    icon: planet
+    label: TOUTES LES GRANDES LUNES
+  text: On appelle ça le verrouillage par effet de marée. Et toutes les grandes lunes le font.
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: AU TOTAL, ON EN VOIT
+    value: 59
+    unit: '%'
+    icon: moon
+    caption: de sa surface, grâce à la libration
+  text: 'Petit bonus : en se balançant légèrement, elle nous laisse voir 59 % de sa surface.'
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: moon
+    big: Elle tourne, mais toujours la même face
+  text: Elle tourne. Mais toujours la même face.
+  claims:
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

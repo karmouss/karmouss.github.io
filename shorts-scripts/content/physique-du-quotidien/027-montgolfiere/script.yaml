@@ -1,0 +1,162 @@
+title_working: Comment une montgolfière peut-elle monter ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - air
+  scene:
+    type: title
+    kicker: JUSTE DE L'AIR ?
+    icon: flame
+    tint: warm
+  text: Une montgolfière vole grâce à… de l'air.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE BRÛLEUR
+    icon: flame
+    label: ON CHAUFFE L'AIR
+  text: Sous le ballon, un brûleur au propane chauffe l'air qu'il contient.
+  claims:
+  - C4
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: ET LA NACELLE ?
+    icon: balloon
+    color: warm
+  text: Mais comment de l'air chaud peut-il soulever une nacelle entière ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - moins
+  scene:
+    type: particles
+    kicker: MÊME VOLUME
+    boxes:
+    - mode: gas
+      n: 44
+      heat: 0.2
+      label: AIR FROID
+      color: cold
+    - mode: gas
+      n: 26
+      heat: 1.0
+      label: AIR CHAUD
+      color: warm
+  text: 'Chauffé, l''air s''agite : moins de molécules tiennent dans le même volume.'
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: PLUS LÉGER
+    left:
+      icon: balloon
+      label: air chaud
+      value: moins dense
+      color: warm
+    right:
+      icon: cloud
+      label: air froid autour
+      value: plus dense
+      color: cold
+    winner: left
+    at: léger
+  text: Le ballon plein d'air chaud est donc plus léger que le même volume d'air froid autour.
+  claims:
+  - C1
+  - C2
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: LA POUSSÉE
+    icon: balloon
+    arrows:
+    - dir: up
+      label: poussée
+      color: warm
+      size: 0.6
+    - dir: down
+      label: air froid qui descend
+      color: cold
+      size: 0.35
+  text: 'L''air froid, plus lourd, descend et passe dessous : il pousse le ballon vers le haut.'
+  claims:
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: POUR DESCENDRE
+    icon: balloon
+    label: ON LIBÈRE DE L'AIR CHAUD
+    color: red
+  text: Et pour redescendre ? Le pilote laisse s'échapper un peu d'air chaud par le haut.
+  claims:
+  - C5
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: flame
+    big: Elle vole grâce à de l'air chaud
+    color: warm
+  text: Elle vole grâce à… de l'air. Chaud.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

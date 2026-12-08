@@ -1,0 +1,73 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  nasm:
+    type: institutional_page
+    title: How does a hot air balloon fly?
+    authors:
+    - Smithsonian National Air and Space Museum
+    venue: Smithsonian NASM
+    year: s.d.
+    doi: null
+    url: https://howthingsfly.si.edu/ask-an-explainer/how-does-hot-air-balloon-fly
+    accessed: '2026-12-08'
+  nasa_grc:
+    type: institutional_page
+    title: Hot Air Balloon
+    authors:
+    - NASA Glenn Research Center
+    venue: NASA
+    year: s.d.
+    doi: null
+    url: https://www.grc.nasa.gov/WWW/K-12/TRC/Aeronautics/Hot_Air_Balloon.html
+    accessed: '2026-12-08'
+  noaa:
+    type: institutional_page
+    title: Parcel Theory
+    authors:
+    - NOAA JetStream
+    venue: NOAA
+    year: s.d.
+    doi: null
+    url: https://www.noaa.gov/jetstream/upperair/parcel-theory
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'Une montgolfière vole quand l''air à l''intérieur est moins dense que l''air qui l''entoure : l''air chaud est
+      moins dense que l''air froid.'
+    sources:
+    - nasm
+    evidence: established
+    excerpt: 'Smithsonian : vole quand l''air intérieur est moins dense que l''air autour.'
+    status: verified
+  C2:
+    text: 'Chauffé, l''air s''agite : moins de molécules occupent le même volume, il est donc plus léger qu''un même volume
+      d''air froid.'
+    sources:
+    - nasa_grc
+    evidence: established
+    excerpt: 'NASA Glenn : moins de molécules dans le même espace, l''air chaud a moins de masse.'
+    status: verified
+  C3:
+    text: 'La gravité tire l''air froid, plus dense, vers le bas : il passe sous l''air chaud et le pousse vers le haut.'
+    sources:
+    - noaa
+    evidence: established
+    excerpt: 'NOAA : l''air froid tiré vers le bas passe sous l''air chaud et le fait monter.'
+    status: verified
+  C4:
+    text: Un brûleur, généralement au propane, chauffe l'air du ballon par l'ouverture du bas.
+    sources:
+    - nasm
+    evidence: established
+    excerpt: 'Smithsonian : brûleur alimenté en général au propane liquide.'
+    status: verified
+  C5:
+    text: Pour descendre, le pilote laisse s'échapper de l'air chaud par une ouverture en haut du ballon.
+    sources:
+    - nasm
+    evidence: established
+    excerpt: 'Smithsonian : le pilote relâche de l''air chaud par un évent au sommet.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

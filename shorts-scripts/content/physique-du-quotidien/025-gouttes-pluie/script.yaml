@@ -1,0 +1,150 @@
+title_working: Quelle est la vraie forme d'une goutte de pluie ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - larme
+  scene:
+    type: title
+    kicker: IDÉE REÇUE
+    icon: drop
+    tint: cold
+  text: Une goutte de pluie n'a pas la forme d'une larme.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: CE QU'ON DESSINE
+    icon: drop
+    label: UNE POINTE EN HAUT ?
+  text: Pourtant, partout, on la dessine avec une jolie pointe en haut.
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: SA VRAIE FORME ?
+    icon: cloud
+  text: Alors, à quoi ressemble vraiment une goutte qui tombe ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - ronde
+  scene:
+    type: icon
+    kicker: 'PETITE : UNE BILLE'
+    icon: bubble
+    label: 'RAYON < 1 MM : SPHÈRE'
+  text: 'Petite, elle est parfaitement ronde : la tension de surface la serre comme une bille.'
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: EN TOMBANT
+    icon: drop
+    arrows:
+    - dir: down
+      label: elle tombe
+      color: cold
+      size: 0.5
+    - dir: up
+      label: l'air appuie
+      color: accent
+      size: 0.45
+      at: appuie
+  text: Mais en grossissant, elle tombe plus vite, et l'air appuie fort sur son dessous.
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: ELLE SE DÉFORME
+    items:
+    - icon: bubble
+      text: d'abord une sphère
+    - icon: drop
+      text: le dessous s'aplatit
+      at: aplatit
+    - icon: cloud
+      text: le dessus reste bombé
+      at: bombé
+  text: Son dessous s'aplatit, son dessus reste bombé.
+  claims:
+  - C3
+  - C4
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LA VRAIE FORME
+    icon: cloud
+    label: UN PAIN À HAMBURGER
+    color: warm
+  text: 'Résultat : une grosse goutte ressemble plutôt à un pain à hamburger.'
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: drop
+    big: Pas une larme, un pain à hamburger
+  text: Pas une larme. Un pain à hamburger.
+  claims:
+  - C4
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

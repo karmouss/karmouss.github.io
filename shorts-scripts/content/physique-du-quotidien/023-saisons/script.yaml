@@ -1,0 +1,176 @@
+title_working: Pourquoi y a-t-il des saisons ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - près
+  scene:
+    type: title
+    kicker: EN PLEIN HIVER
+    icon: earth
+    tint: cold
+  text: En janvier, la Terre est au plus près du Soleil.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: EN JANVIER
+    prefix: '≈ '
+    value: 147
+    unit: millions de km
+    icon: sun
+    caption: le point le plus proche du Soleil
+  text: Environ 147 millions de kilomètres. Et pourtant, chez nous, c'est l'hiver.
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: ALORS QUOI ?
+    icon: sun
+  text: Alors, si ce n'est pas la distance, qu'est-ce qui fait les saisons ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - inclinaison
+  scene:
+    type: number
+    kicker: L'AXE PENCHE DE
+    value: 23.5
+    decimals: 1
+    unit: °
+    icon: earth
+  text: 'L''inclinaison de la Terre : son axe penche d''environ 23,5 degrés.'
+  claims:
+  - C3
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: TOUJOURS LE MÊME CAP
+    icon: earth
+    label: AXE FIXE DANS L'ESPACE
+  text: Et cet axe pointe toujours dans la même direction, tout au long de l'année.
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: PENCHÉ OU PAS
+    left:
+      icon: sun
+      label: penché vers le Soleil
+      value: été
+      color: warm
+    right:
+      icon: snowflake
+      label: penché à l'opposé
+      value: hiver
+      color: cold
+  text: 'Quand ton hémisphère penche vers le Soleil, ses rayons arrivent plus droit : c''est l''été.'
+  claims:
+  - C4
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: EN RÉSUMÉ
+    items:
+    - icon: earth
+      text: La Terre est inclinée
+    - icon: sun
+      text: les rayons tombent plus ou moins droit
+      at: inclinaison
+    - icon: thermometer
+      text: d'où l'été et l'hiver
+      at: distance
+  text: Les saisons viennent de cette inclinaison, pas de la distance.
+  claims:
+  - C2
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: LA PREUVE
+    left:
+      icon: snowflake
+      label: France
+      value: hiver
+      color: cold
+    right:
+      icon: sun
+      label: Australie
+      value: été
+      color: warm
+  text: 'Preuve : quand c''est l''hiver en France, c''est l''été en Australie.'
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: earth
+    big: Au plus près du Soleil, en plein hiver
+  text: Au plus près du Soleil… en plein hiver.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

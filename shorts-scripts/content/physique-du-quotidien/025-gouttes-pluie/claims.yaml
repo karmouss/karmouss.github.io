@@ -1,0 +1,57 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  usgs:
+    type: institutional_page
+    title: Are Raindrops Shaped Like Teardrops?
+    authors:
+    - USGS Water Science School
+    venue: U.S. Geological Survey
+    year: s.d.
+    doi: null
+    url: https://www.usgs.gov/water-science-school/science/are-raindrops-shaped-teardrops
+    accessed: '2026-12-08'
+  gpm:
+    type: institutional_page
+    title: The Shape of a Raindrop
+    authors:
+    - NASA Global Precipitation Measurement
+    venue: NASA
+    year: s.d.
+    doi: null
+    url: https://gpm.nasa.gov/resources/students-and-educators/the-shape-of-a-raindrop
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: Les vraies gouttes de pluie ne ressemblent pas à des larmes, contrairement à leur représentation habituelle.
+    sources:
+    - usgs
+    evidence: established
+    excerpt: 'USGS : les vraies gouttes ressemblent peu à cette image populaire de larme.'
+    status: verified
+  C2:
+    text: 'Les petites gouttes (rayon inférieur à 1 mm) sont sphériques : la tension de surface les tient rondes.'
+    sources:
+    - usgs
+    - gpm
+    evidence: measurement
+    excerpt: 'USGS : rayon inférieur à 1 mm, gouttes sphériques.'
+    status: verified
+  C3:
+    text: En grossissant, la goutte tombe plus vite ; la pression de l'air sur son dessous l'aplatit.
+    sources:
+    - usgs
+    - gpm
+    evidence: established
+    excerpt: 'USGS : la vitesse augmente, la pression sur le dessous aplatit la goutte.'
+    status: verified
+  C4:
+    text: 'Une goutte plus grosse prend la forme d''un pain à hamburger : bombée dessus, aplatie dessous.'
+    sources:
+    - usgs
+    - gpm
+    evidence: established
+    excerpt: 'USGS : les plus grosses ont plutôt la forme d''un pain à hamburger.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

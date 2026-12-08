@@ -1,0 +1,72 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  psu:
+    type: course
+    title: 'METEO 3 — Earth as a Temperature Controller: Part II'
+    authors:
+    - Penn State Department of Meteorology
+    venue: Pennsylvania State University
+    year: s.d.
+    doi: null
+    url: https://www.e-education.psu.edu/meteo3/print/book/export/html/1968
+    accessed: '2026-12-08'
+  britannica:
+    type: encyclopedia
+    title: Lapse rate
+    authors:
+    - Encyclopaedia Britannica
+    venue: Encyclopaedia Britannica
+    year: s.d.
+    doi: null
+    url: https://www.britannica.com/science/lapse-rate
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: Dans la basse atmosphère, la source de chaleur principale est la surface de la Terre, pas le Soleil directement.
+    sources:
+    - psu
+    evidence: established
+    excerpt: 'Penn State : la source de chaleur principale de cette couche est la surface terrestre.'
+    status: verified
+  C2:
+    text: En moyenne, la température baisse d'environ 6,5 °C par kilomètre d'altitude dans la basse atmosphère.
+    sources:
+    - psu
+    - britannica
+    evidence: measurement
+    excerpt: 'Penn State / Britannica : environ 6,5 °C par kilomètre.'
+    status: verified
+  C3:
+    text: Les températures diminuent donc avec l'altitude dans la basse atmosphère (troposphère).
+    sources:
+    - psu
+    evidence: established
+    excerpt: 'Penn State : les températures baissent avec l''altitude dans la basse atmosphère.'
+    status: verified
+  C4:
+    text: 'Calcul : à 3 000 m, soit 3 km plus haut, il fait en moyenne environ 19,5 °C de moins (3 × 6,5), soit près de 20
+      °C.'
+    sources:
+    - psu
+    - britannica
+    evidence: calculation
+    excerpt: ''
+    status: verified
+    check:
+      fn: product
+      args:
+        a: 3
+        b: 6.5
+      expect: 19.5
+      tol: 0.001
+  C5:
+    text: Ce taux varie selon le lieu et le moment ; 6,5 °C par km est une moyenne.
+    sources:
+    - psu
+    - britannica
+    evidence: established
+    excerpt: 'Britannica : le gradient varie fortement ; il vaut en moyenne 6,5 °C par km.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

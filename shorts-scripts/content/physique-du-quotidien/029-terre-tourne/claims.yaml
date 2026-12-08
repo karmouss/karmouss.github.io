@@ -1,0 +1,72 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  ipac:
+    type: institutional_page
+    title: Why don't we feel Earth move?
+    authors:
+    - Caltech IPAC — Cool Cosmos
+    venue: California Institute of Technology
+    year: s.d.
+    doi: null
+    url: https://coolcosmos.ipac.caltech.edu/ask/60-Why-don-t-we-feel-Earth-move
+    accessed: '2026-12-08'
+  earthsky:
+    type: article
+    title: Earth's spin is constant. Why don't we feel it?
+    authors:
+    - EarthSky
+    venue: EarthSky
+    year: s.d.
+    doi: null
+    url: https://earthsky.org/earth/why-cant-we-feel-earths-spin/
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: À l'équateur, la surface de la Terre se déplace à environ 1 600 km/h (1 000 miles par heure) du fait de sa rotation.
+    sources:
+    - ipac
+    - earthsky
+    evidence: measurement
+    excerpt: 'Caltech IPAC : environ 1 600 km/h à l''équateur.'
+    status: verified
+  C2:
+    text: La Terre fait un tour sur elle-même en 24 heures.
+    sources:
+    - ipac
+    - earthsky
+    evidence: established
+    excerpt: 'IPAC : la Terre tourne sur son axe toutes les 24 heures.'
+    status: verified
+  C3:
+    text: 'On ne sent rien car ce mouvement est constant : on ne perçoit que les changements de vitesse, comme dans un avion
+      qui vole régulièrement.'
+    sources:
+    - ipac
+    - earthsky
+    evidence: established
+    excerpt: 'IPAC : l''effet est constant, rien ne nous indique que nous bougeons.'
+    status: verified
+  C4:
+    text: Nous, l'air et les océans tournons avec la Terre, à la même vitesse.
+    sources:
+    - earthsky
+    evidence: established
+    excerpt: 'EarthSky : tout, océans et atmosphère compris, tourne avec la Terre à la même vitesse.'
+    status: verified
+  C5:
+    text: La Terre tourne aussi autour du Soleil à environ 107 000 km/h.
+    sources:
+    - ipac
+    evidence: measurement
+    excerpt: 'Caltech IPAC : environ 107 000 km/h autour du Soleil.'
+    status: verified
+  C6:
+    text: Un avion de ligne vole à environ 800 km/h, soit environ la moitié de la vitesse de rotation à l'équateur.
+    sources:
+    - earthsky
+    evidence: measurement
+    excerpt: 'EarthSky : environ 800 km/h, à peu près la moitié de la vitesse à l''équateur.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

@@ -1,0 +1,43 @@
+id: 027-montgolfiere
+channel: physique-du-quotidien
+language: fr
+question: Comment une montgolfière peut-elle monter ?
+niche: physique-du-quotidien
+status: queued
+priority: 76
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne)
+virality:
+  curiosity:
+    score: 8
+    why: Image forte.
+  retention:
+    score: 7
+    why: Mécanisme simple.
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 8
+    why: Densité, poussée.
+  originality:
+    score: 7
+    why: Angle pilotage.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Particules chaud/froid.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Une montgolfière vole grâce à… de l'air.
+  technique: fait_contre_intuitif
+  visual: flamme, ballon
+  claims:
+  - C1

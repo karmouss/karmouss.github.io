@@ -1,0 +1,168 @@
+title_working: Pourquoi ne sent-on pas la Terre tourner ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - 1 600
+  scene:
+    type: title
+    kicker: SANS RIEN SENTIR
+    icon: earth
+    tint: cold
+  text: En ce moment, tu tournes à 1 600 km/h. Sans rien sentir.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: À L'ÉQUATEUR
+    prefix: '≈ '
+    value: 1600
+    unit: km/h
+    icon: earth
+    caption: un tour complet en 24 heures
+  text: C'est la vitesse du sol à l'équateur, car la Terre fait un tour en 24 heures.
+  claims:
+  - C1
+  - C2
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: ET LE VENT ?
+    icon: cloud
+  text: Alors pourquoi ne sens-tu pas le moindre courant d'air ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - tout
+  scene:
+    type: steps
+    kicker: TOUT TOURNE ENSEMBLE
+    items:
+    - icon: rock
+      text: le sol
+    - icon: cloud
+      text: l'air
+      at: air
+    - icon: sea
+      text: les océans
+      at: océans
+  text: 'Parce que tout tourne avec toi : le sol, l''air, les océans.'
+  claims:
+  - C4
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: VITESSE CONSTANTE
+    icon: gauge
+    label: PAS D'À-COUP, RIEN À SENTIR
+  text: Et ce mouvement est parfaitement régulier. Or ton corps ne sent que les changements de vitesse.
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: COMME EN AVION
+    left:
+      icon: plane
+      label: avion
+      value: ≈ 800 km/h
+      color: accent
+    right:
+      icon: earth
+      label: Terre
+      value: ≈ 1 600 km/h
+      color: cold
+  text: 'Comme dans un avion à 800 km/h : en vol régulier, tu ne sens rien.'
+  claims:
+  - C6
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: CE QU'ON SENT
+    icon: stopwatch
+    label: SEULEMENT LES À-COUPS
+  text: Tu ne sens pas la vitesse. Tu sentirais seulement si la Terre freinait.
+  claims:
+  - C3
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: AUTOUR DU SOLEIL
+    prefix: '≈ '
+    value: 107000
+    unit: km/h
+    icon: sun
+  text: Et en plus, la Terre file autour du Soleil à environ 107 000 km/h.
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: earth
+    big: 1 600 km/h, et tu ne sens rien
+  text: 1 600 km/h. Et tu ne sens rien.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

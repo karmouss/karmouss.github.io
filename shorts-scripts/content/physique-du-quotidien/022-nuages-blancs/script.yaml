@@ -1,0 +1,176 @@
+title_working: Pourquoi les nuages sont-ils blancs alors que le ciel est bleu ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - blancs
+  scene:
+    type: title
+    kicker: BLEU OU BLANC ?
+    icon: cloud
+    tint: cold
+  text: Le ciel est bleu. Pourtant, les nuages sont blancs.
+  claims:
+  - C1
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: MÊME LUMIÈRE
+    left:
+      icon: earth
+      label: ciel
+      value: bleu
+      color: cold
+    right:
+      icon: cloud
+      label: nuage
+      value: blanc
+      color: glass
+  text: C'est la même lumière du Soleil qui éclaire le ciel et les nuages.
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: POURQUOI ?
+    icon: sun
+  text: Alors pourquoi ne prennent-ils pas la même couleur ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - taille
+  scene:
+    type: particles
+    kicker: UNE HISTOIRE DE TAILLE
+    boxes:
+    - mode: gas
+      n: 40
+      heat: 0.4
+      label: 'AIR : MINUSCULE'
+      color: blue
+    - mode: liquid
+      n: 18
+      heat: 0.2
+      label: 'NUAGE : GOUTTES'
+      color: glass
+  text: Tout dépend de la taille de ce qui renvoie la lumière.
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: scatter
+    kicker: DANS L'AIR
+    path: short
+    label: SURTOUT LE BLEU
+  text: Les molécules de l'air, minuscules, renvoient surtout le bleu.
+  claims:
+  - C4
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: wave
+    kicker: DANS LE NUAGE
+    waves:
+    - wavelength: 130
+      color: blue
+      label: BLEU
+    - wavelength: 180
+      color: green
+      label: VERT
+    - wavelength: 240
+      color: red
+      label: ROUGE
+  text: Les gouttes d'un nuage, bien plus grosses, renvoient toutes les couleurs à la fois.
+  claims:
+  - C2
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: TOUT MÉLANGÉ
+    icon: cloud
+    label: = BLANC
+  text: Et toutes les couleurs mélangées, c'est du blanc.
+  claims:
+  - C3
+  - C1
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: ET LES NUAGES GRIS ?
+    icon: storm
+    label: TROP ÉPAIS
+    color: muted
+  text: 'Plus un nuage s''épaissit, moins la lumière le traverse : son dessous devient gris.'
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: cloud
+    big: Ciel bleu, nuages blancs, même lumière
+  text: Ciel bleu. Nuages blancs. Même lumière.
+  claims:
+  - C1
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

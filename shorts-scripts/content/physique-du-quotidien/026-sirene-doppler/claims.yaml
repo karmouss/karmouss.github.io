@@ -1,0 +1,73 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  os_cp:
+    type: textbook
+    title: College Physics for AP Courses 2e — 17.4 Doppler Effect and Sonic Booms
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2022
+    doi: null
+    url: https://openstax.org/books/college-physics-ap-courses-2e/pages/17-4-doppler-effect-and-sonic-booms
+    accessed: '2026-12-08'
+  os_up1:
+    type: textbook
+    title: University Physics Volume 1 — 17.7 The Doppler Effect
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2016
+    doi: null
+    url: https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect
+    accessed: '2026-12-08'
+  os_phys:
+    type: textbook
+    title: Physics — 14.3 Doppler Effect and Sonic Booms
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2020
+    doi: null
+    url: https://openstax.org/books/physics/pages/14-3-doppler-effect-and-sonic-booms
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: La sirène émet toujours le même son (fréquence constante) ; c'est la fréquence perçue qui change.
+    sources:
+    - os_up1
+    evidence: established
+    excerpt: 'OpenStax : la fréquence entendue change alors que la sirène émet une fréquence constante.'
+    status: verified
+  C2:
+    text: L'effet Doppler est le changement de hauteur perçue d'un son dû au mouvement relatif de la source et de l'auditeur.
+    sources:
+    - os_phys
+    - os_cp
+    evidence: established
+    excerpt: 'OpenStax : changement de hauteur perçue dû au mouvement relatif.'
+    status: verified
+  C3:
+    text: 'Devant la source en mouvement, les compressions de l''air sont plus rapprochées : la fréquence perçue est plus
+      haute ; derrière, plus espacées : plus basse.'
+    sources:
+    - os_cp
+    evidence: established
+    excerpt: 'OpenStax 17.4 : compressions plus rapprochées d''un côté, plus espacées de l''autre.'
+    status: verified
+  C4:
+    text: Le son passe de l'aigu au grave quand le véhicule passe ; plus il va vite, plus l'écart est grand.
+    sources:
+    - os_cp
+    evidence: established
+    excerpt: 'OpenStax : l''aigu devient grave au passage ; plus c''est rapide, plus le décalage est grand.'
+    status: verified
+  C5:
+    text: L'effet porte le nom du physicien autrichien Christian Doppler (1803-1853).
+    sources:
+    - os_up1
+    evidence: established
+    excerpt: 'OpenStax : nommé d''après Christian Johann Doppler (1803–1853).'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

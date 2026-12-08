@@ -1,0 +1,44 @@
+id: 022-nuages-blancs
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi les nuages sont-ils blancs alors que le ciel est bleu ?
+niche: physique-du-quotidien
+status: queued
+priority: 80
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne)
+virality:
+  curiosity:
+    score: 8
+    why: Contraste vu tous les jours.
+  retention:
+    score: 8
+    why: Twist nuages gris.
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 8
+    why: Diffusion de Mie.
+  originality:
+    score: 7
+    why: Suite logique du ciel bleu.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Gouttes et couleurs.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Le ciel est bleu. Pourtant, les nuages sont blancs.
+  technique: paradoxe
+  visual: nuage sur ciel bleu
+  claims:
+  - C1
+  - C3

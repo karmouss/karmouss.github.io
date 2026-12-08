@@ -1,0 +1,75 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  nasa_tl:
+    type: institutional_page
+    title: Tidal Locking
+    authors:
+    - NASA Science
+    venue: NASA
+    year: s.d.
+    doi: null
+    url: https://science.nasa.gov/moon/tidal-locking/
+    accessed: '2026-12-08'
+  skyatnight:
+    type: article
+    title: Why we always see the same side of the Moon
+    authors:
+    - BBC Sky at Night Magazine
+    venue: BBC Sky at Night Magazine
+    year: s.d.
+    doi: null
+    url: https://www.skyatnightmagazine.com/space-science/why-always-see-same-side-moon
+    accessed: '2026-12-08'
+  unlv:
+    type: course
+    title: 'Figure: Lunar tidal locking illustrated and explicated'
+    authors:
+    - UNLV Department of Physics and Astronomy
+    venue: University of Nevada, Las Vegas
+    year: s.d.
+    doi: null
+    url: https://www.physics.unlv.edu/~jeffery/astro/moon/tidal_locking_moon.html
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: La Lune tourne sur elle-même en environ 27,3 jours, le même temps qu'il lui faut pour faire le tour de la Terre.
+    sources:
+    - skyatnight
+    - nasa_tl
+    evidence: measurement
+    excerpt: 'Sky at Night : rotation en 27,3 jours, autant que pour faire le tour de la Terre.'
+    status: verified
+  C2:
+    text: Grâce à cette rotation synchrone (verrouillage par effet de marée), la même face reste toujours tournée vers la
+      Terre.
+    sources:
+    - nasa_tl
+    - skyatnight
+    evidence: established
+    excerpt: 'NASA : la face visible reste toujours en vue du fait du verrouillage par effet de marée.'
+    status: verified
+  C3:
+    text: Dès sa jeunesse, la gravité terrestre a étiré la Lune ; l'énergie ainsi dissipée a freiné sa rotation jusqu'à la
+      caler sur son orbite.
+    sources:
+    - nasa_tl
+    evidence: established
+    excerpt: 'NASA : l''énergie dissipée a ralenti la rotation de la Lune.'
+    status: verified
+  C4:
+    text: Toutes les grandes lunes du Système solaire sont verrouillées sur leur planète.
+    sources:
+    - nasa_tl
+    evidence: established
+    excerpt: 'NASA : toutes les grandes lunes du système solaire sont verrouillées par effet de marée.'
+    status: verified
+  C5:
+    text: Grâce à la libration, on voit en tout environ 59 % de la surface de la Lune, mais environ 50 % à la fois.
+    sources:
+    - unlv
+    evidence: measurement
+    excerpt: 'UNLV : grâce à la libration, environ 59 % de la surface, mais 50 % à la fois.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

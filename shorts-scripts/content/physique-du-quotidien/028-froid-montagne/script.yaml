@@ -1,0 +1,165 @@
+title_working: Pourquoi fait-il plus froid en montagne alors qu'on est plus près du Soleil ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - froid
+  scene:
+    type: title
+    kicker: PLUS PRÈS, PLUS FROID ?
+    icon: mountain
+    tint: cold
+  text: Plus près du Soleil en montagne. Pourtant, il y fait plus froid.
+  claims:
+  - C1
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: EN HAUT, EN BAS
+    left:
+      icon: mountain
+      label: sommet
+      value: froid
+      color: cold
+    right:
+      icon: sun
+      label: vallée
+      value: plus chaud
+      color: warm
+  text: Le sommet est enneigé, alors que la vallée, plus bas, est au chaud.
+  claims:
+  - C3
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: POURQUOI ?
+    icon: sun
+  text: Alors, pourquoi s'approcher du Soleil refroidit-il ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - sol
+  scene:
+    type: steps
+    kicker: LE VRAI RADIATEUR
+    items:
+    - icon: sun
+      text: Le Soleil chauffe le sol
+    - icon: rock
+      text: le sol chauffe l'air
+      at: chauffé
+    - icon: cloud
+      text: l'air chaud est en bas
+      at: sol
+  text: 'Parce que l''air n''est presque pas chauffé par le Soleil : il est chauffé par le sol.'
+  claims:
+  - C1
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: LOIN DU RADIATEUR
+    icon: mountain
+    arrows:
+    - dir: up
+      label: plus froid
+      color: cold
+      size: 0.55
+    - dir: down
+      label: plus chaud
+      color: warm
+      size: 0.4
+  text: Plus tu t'éloignes du sol, plus tu t'éloignes du radiateur.
+  claims:
+  - C1
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis:
+    - 6,5
+  scene:
+    type: number
+    kicker: PAR KILOMÈTRE
+    prefix: −
+    value: 6.5
+    decimals: 1
+    unit: °C
+    icon: thermometer
+    caption: en moyenne, dans la basse atmosphère
+  text: En moyenne, la température baisse d'environ 6,5 degrés par kilomètre.
+  claims:
+  - C2
+  - C5
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: À 3 000 M
+    prefix: ≈ −
+    value: 20
+    unit: °C
+    icon: mountain
+    caption: par rapport au niveau de la mer (3 × 6,5)
+  text: À 3 000 mètres, il fait donc environ 20 degrés de moins qu'au bord de la mer.
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: mountain
+    big: Plus près du Soleil, mais plus loin du sol
+  text: Plus près du Soleil. Mais plus loin du sol.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

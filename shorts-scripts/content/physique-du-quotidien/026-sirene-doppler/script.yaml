@@ -1,0 +1,163 @@
+title_working: Pourquoi le son d'une sirène change-t-il quand elle passe ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - jamais
+  scene:
+    type: title
+    kicker: ÉCOUTE BIEN
+    icon: speaker
+    tint: neutral
+  text: Cette sirène ne change jamais de son. Pourtant, tu l'entends changer.
+  claims:
+  - C1
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: AU PASSAGE
+    left:
+      icon: speaker
+      label: elle approche
+      value: aigu
+      color: accent
+    right:
+      icon: speaker
+      label: elle s'éloigne
+      value: grave
+      color: cold
+  text: 'Elle approche : son aigu. Elle s''éloigne : son grave.'
+  claims:
+  - C4
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: MÊME SON ?
+    icon: speaker
+  text: Alors, comment le même son peut-il devenir plus grave ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - rattrape
+  scene:
+    type: wave
+    kicker: ELLE SE RATTRAPE
+    speed: 1.4
+    waves:
+    - wavelength: 200
+      color: cold
+      label: LE SON EST UNE ONDE
+  text: Le son est une onde. En roulant, la sirène rattrape ses propres ondes.
+  claims:
+  - C3
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: wave
+    kicker: DEVANT
+    waves:
+    - wavelength: 110
+      color: accent
+      label: 'ONDES TASSÉES : AIGU'
+  text: 'Devant elle, les ondes se tassent : elles arrivent plus souvent, le son paraît plus aigu.'
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: wave
+    kicker: DERRIÈRE
+    waves:
+    - wavelength: 280
+      color: cold
+      label: 'ONDES ÉTIRÉES : GRAVE'
+  text: 'Derrière, elles s''étirent : le son paraît plus grave.'
+  claims:
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: EFFET DOPPLER
+    icon: speaker
+    label: PLUS VITE = PLUS D'ÉCART
+  text: C'est l'effet Doppler. Et plus le véhicule va vite, plus l'écart s'entend.
+  claims:
+  - C2
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: SON NOM
+    icon: magnifier
+    label: CHRISTIAN DOPPLER
+  text: Il porte le nom de Christian Doppler, un physicien autrichien du XIXe siècle.
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: speaker
+    big: Même sirène, son différent
+  text: Même sirène. Le son, lui, change.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

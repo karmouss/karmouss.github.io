@@ -1,0 +1,44 @@
+id: 028-froid-montagne
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi fait-il plus froid en montagne alors qu'on est plus près du Soleil ?
+niche: physique-du-quotidien
+status: queued
+priority: 80
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne)
+virality:
+  curiosity:
+    score: 9
+    why: Paradoxe parfait.
+  retention:
+    score: 8
+    why: Chiffre −6,5 °C/km.
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 8
+    why: Atmosphère chauffée par le sol.
+  originality:
+    score: 7
+    why: Angle calcul 3 000 m.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Montagne, thermomètre.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Plus près du Soleil en montagne. Pourtant, il y fait plus froid.
+  technique: paradoxe
+  visual: montagne enneigée
+  claims:
+  - C1
+  - C3

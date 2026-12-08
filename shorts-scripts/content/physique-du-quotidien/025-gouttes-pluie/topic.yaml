@@ -1,0 +1,43 @@
+id: 025-gouttes-pluie
+channel: physique-du-quotidien
+language: fr
+question: Quelle est la vraie forme d'une goutte de pluie ?
+niche: physique-du-quotidien
+status: queued
+priority: 77
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne)
+virality:
+  curiosity:
+    score: 9
+    why: Idée reçue visuelle.
+  retention:
+    score: 8
+    why: Forme surprenante.
+  shareability:
+    score: 9
+    why: Très partageable.
+  educational:
+    score: 7
+    why: Tension de surface, air.
+  originality:
+    score: 8
+    why: Angle « pain à burger ».
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Forme qui change.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Une goutte de pluie n'a pas la forme d'une larme.
+  technique: fait_contre_intuitif
+  visual: goutte
+  claims:
+  - C1

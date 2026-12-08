@@ -1,0 +1,75 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  metoffice:
+    type: institutional_page
+    title: Why are clouds white?
+    authors:
+    - Met Office
+    venue: Met Office
+    year: s.d.
+    doi: null
+    url: https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white
+    accessed: '2026-12-08'
+  hko:
+    type: institutional_page
+    title: Colours of Clouds
+    authors:
+    - Kok Mang-hin
+    venue: Hong Kong Observatory
+    year: 2011
+    doi: null
+    url: https://www.hko.gov.hk/en/education/earth-science/optical-phenomena/00349-colours-of-clouds.html
+    accessed: '2026-12-08'
+  sciam:
+    type: article
+    title: Why do clouds turn gray before it rains?
+    authors:
+    - Scientific American
+    venue: Scientific American
+    year: s.d.
+    doi: null
+    url: https://www.scientificamerican.com/article/why-do-clouds-turn-gray-b/
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'La lumière du Soleil est blanche : elle contient toutes les couleurs.'
+    sources:
+    - metoffice
+    evidence: established
+    excerpt: 'Met Office : les nuages sont blancs parce que la lumière du Soleil est blanche.'
+    status: verified
+  C2:
+    text: Les gouttelettes et cristaux des nuages (environ 10 µm ou plus) sont bien plus grands que les longueurs d'onde visibles.
+    sources:
+    - hko
+    evidence: measurement
+    excerpt: 'Hong Kong Observatory : gouttelettes d''environ 10 µm, bien plus grandes que les longueurs d''onde visibles.'
+    status: verified
+  C3:
+    text: 'Ces grosses gouttes diffusent toutes les couleurs presque de la même façon (diffusion de Mie) : la lumière reste
+      blanche.'
+    sources:
+    - hko
+    - metoffice
+    evidence: established
+    excerpt: 'Met Office : les gouttelettes diffusent toutes les couleurs presque également.'
+    status: verified
+  C4:
+    text: Les minuscules molécules de l'air, elles, diffusent surtout le bleu (diffusion Rayleigh), d'où le ciel bleu.
+    sources:
+    - hko
+    evidence: established
+    excerpt: 'Hong Kong Observatory : diffusion sélective (Rayleigh) qui donne la couleur bleue du ciel.'
+    status: verified
+  C5:
+    text: 'Quand un nuage s''épaissit, moins de lumière le traverse : sa base paraît grise, tout en diffusant encore toutes
+      les couleurs.'
+    sources:
+    - sciam
+    - hko
+    evidence: established
+    excerpt: 'SciAm : plus épais, le dessous des nuages paraît plus sombre, perçu gris.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

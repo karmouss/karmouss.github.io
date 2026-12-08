@@ -1,0 +1,44 @@
+id: 024-lune-meme-face
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi la Lune nous montre-t-elle toujours la même face ?
+niche: physique-du-quotidien
+status: queued
+priority: 79
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne)
+virality:
+  curiosity:
+    score: 9
+    why: Mystère connu de tous.
+  retention:
+    score: 8
+    why: Twist « elle tourne quand même ».
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 8
+    why: Rotation synchrone.
+  originality:
+    score: 7
+    why: Angle 59 %.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 7
+    why: Lune et Terre.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: La Lune tourne sur elle-même. Pourtant, on voit toujours la même face.
+  technique: paradoxe
+  visual: Lune
+  claims:
+  - C1
+  - C2
