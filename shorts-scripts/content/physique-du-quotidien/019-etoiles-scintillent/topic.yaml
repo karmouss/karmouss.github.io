@@ -1,0 +1,43 @@
+id: 019-etoiles-scintillent
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi les étoiles scintillent-elles, mais pas les planètes ?
+niche: physique-du-quotidien
+status: queued
+priority: 79
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 9
+    why: Révélation surprenante.
+  retention:
+    score: 8
+    why: Astuce étoile/planète.
+  shareability:
+    score: 8
+    why: Utile pour observer.
+  educational:
+    score: 8
+    why: Turbulence, réfraction.
+  originality:
+    score: 7
+    why: Angle astronautes.
+  audience_fit:
+    score: 9
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Étoile qui danse.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Les étoiles ne scintillent pas. C'est notre air qui tremble.
+  technique: fait_contre_intuitif
+  visual: étoile
+  claims:
+  - C1

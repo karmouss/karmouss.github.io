@@ -1,0 +1,156 @@
+title_working: Pourquoi l'arc-en-ciel est-il courbé ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - cercle
+  scene:
+    type: title
+    kicker: PAS UN ARC
+    icon: rainbow
+    marks: false
+  text: Un arc-en-ciel n'est pas un arc. C'est un cercle.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: DANS CHAQUE GOUTTE
+    items:
+    - icon: sun
+      text: la lumière entre et dévie
+    - icon: drop
+      text: elle se réfléchit dedans
+      at: renvoie
+    - icon: rainbow
+      text: elle ressort en couleurs
+      at: toi
+  text: Chaque goutte de pluie dévie la lumière du Soleil et la renvoie vers toi.
+  claims:
+  - C6
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: POURQUOI COURBÉ ?
+    icon: rainbow
+  text: Mais pourquoi forme-t-il toujours une courbe ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - '42'
+  scene:
+    type: number
+    kicker: L'ANGLE MAGIQUE
+    value: 42
+    unit: °
+    icon: drop
+    caption: autour du point opposé au Soleil
+  text: Parce que seules les gouttes situées à environ 42 degrés du point opposé au Soleil t'envoient leurs couleurs.
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: TOUTES À 42°
+    icon: rainbow
+    label: UN CERCLE COMPLET
+  text: Et toutes ces gouttes dessinent un cercle autour de ce point.
+  claims:
+  - C1
+  - C2
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE SOL GÊNE
+    icon: mountain
+    label: ON N'EN VOIT QU'UN ARC
+  text: 'Mais le sol coupe le bas du cercle : on n''en voit qu''un arc.'
+  claims:
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: VU D'AVION
+    icon: plane
+    label: UN ANNEAU COMPLET
+  text: 'Depuis un avion, on peut parfois le voir en entier : un anneau complet.'
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE DOUBLE ARC
+    icon: rainbow
+    label: 10° PLUS LOIN, INVERSÉ
+  text: Et le second arc, 10 degrés plus loin, a ses couleurs inversées.
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: rainbow
+    big: Pas un arc, un cercle
+  text: Pas un arc. Un cercle.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

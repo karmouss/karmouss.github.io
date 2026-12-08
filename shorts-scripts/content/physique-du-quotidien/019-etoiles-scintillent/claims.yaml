@@ -1,0 +1,82 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  britannica:
+    type: encyclopedia
+    title: Why Do Stars Twinkle?
+    authors:
+    - Encyclopaedia Britannica
+    venue: Encyclopaedia Britannica
+    year: s.d.
+    doi: null
+    url: https://www.britannica.com/science/Why-Do-Stars-Twinkle
+    accessed: '2026-12-08'
+  sciam:
+    type: article
+    title: Why do stars twinkle?
+    authors:
+    - John A. Graham (Carnegie Institution of Washington)
+    venue: Scientific American
+    year: s.d.
+    doi: null
+    url: https://www.scientificamerican.com/article/why-do-stars-twinkle/
+    accessed: '2026-12-08'
+  hko:
+    type: institutional_page
+    title: Why do stars twinkle?
+    authors:
+    - Lee Boon-ying
+    venue: Hong Kong Observatory
+    year: s.d.
+    doi: null
+    url: https://www.hko.gov.hk/en/education/earth-science/optical-phenomena/00356-why-do-stars-twinkle.html
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'Les étoiles ne scintillent pas réellement : c''est un effet de l''atmosphère terrestre (scintillation).'
+    sources:
+    - britannica
+    - hko
+    evidence: established
+    excerpt: 'Britannica : la lumière des étoiles ne scintille pas, elle semble scintiller vue de la Terre.'
+    status: verified
+  C2:
+    text: La lumière traverse des couches d'air de températures et de densités différentes qui la dévient.
+    sources:
+    - britannica
+    - hko
+    evidence: established
+    excerpt: 'Hong Kong Observatory : ce sont les variations de température de l''air qui dévient la lumière.'
+    status: verified
+  C3:
+    text: Ces perturbations décalent la lumière de quantités infimes plusieurs fois par seconde.
+    sources:
+    - sciam
+    evidence: established
+    excerpt: 'SciAm : déplacent la lumière d''une étoile plusieurs fois par seconde.'
+    status: verified
+  C4:
+    text: Les étoiles, très lointaines, sont des points ; les planètes, plus proches, sont de petits disques dont les déviations
+      se compensent.
+    sources:
+    - britannica
+    - sciam
+    evidence: established
+    excerpt: 'Britannica : les planètes apparaissent comme de petits disques et ne scintillent généralement pas.'
+    status: verified
+  C5:
+    text: Aucun astronaute dans l'espace n'a rapporté voir les étoiles scintiller.
+    sources:
+    - hko
+    evidence: established
+    excerpt: 'Hong Kong Observatory : aucun astronaute n''a rapporté de scintillement dans l''espace.'
+    status: verified
+  C6:
+    text: C'est comme une pièce au fond d'une piscine, qui semble bouger.
+    sources:
+    - sciam
+    evidence: established
+    excerpt: 'SciAm : comme une pièce au fond d''une piscine qui semble osciller.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

@@ -1,0 +1,43 @@
+id: 003-ciel-bleu
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi le ciel est-il bleu ?
+niche: physique-du-quotidien
+status: queued
+priority: 88
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 9
+    why: Question universelle.
+  retention:
+    score: 8
+    why: Twist « pas violet » + espace noir.
+  shareability:
+    score: 8
+    why: Explication réutilisable.
+  educational:
+    score: 9
+    why: Diffusion Rayleigh, longueur d'onde.
+  originality:
+    score: 6
+    why: Sujet classique, angle « pas violet ».
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 9
+    why: Faisceau, molécules, ondes.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Physique stable.
+hooks:
+- text: Le Soleil est blanc. Pourtant, le ciel est bleu.
+  technique: paradoxe
+  visual: soleil blanc, fond bleu
+  claims:
+  - C1

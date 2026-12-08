@@ -1,0 +1,177 @@
+title_working: Pourquoi voit-on l'éclair avant d'entendre le tonnerre ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - Compte
+  scene:
+    type: title
+    kicker: UNE ASTUCE
+    icon: storm
+    tint: neutral
+  text: 'Compte jusqu''au tonnerre : tu sauras où est tombé l''éclair.'
+  claims:
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: MÊME INSTANT
+    left:
+      icon: bolt
+      label: lumière
+      value: quasi instantanée
+      color: accent
+    right:
+      icon: speaker
+      label: son
+      value: ≈ 1 200 km/h
+      color: cold
+  text: L'éclair et son tonnerre naissent au même instant. Mais ils ne voyagent pas pareil.
+  claims:
+  - C6
+  - C1
+  - C2
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: EN RETARD ?
+    icon: stopwatch
+  text: Alors, pourquoi le grondement arrive-t-il toujours en retard ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - traîne
+  scene:
+    type: wave
+    kicker: LUMIÈRE CONTRE SON
+    speed: 1.6
+    waves:
+    - wavelength: 120
+      color: accent
+      label: 'LUMIÈRE : INSTANTANÉE'
+    - wavelength: 260
+      color: cold
+      label: 'SON : BIEN PLUS LENT'
+      at: son
+  text: Parce que la lumière te parvient presque instantanément, alors que le son se traîne.
+  claims:
+  - C1
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis:
+    - '3'
+  scene:
+    type: number
+    kicker: 1 KM TOUTES LES
+    value: 3
+    unit: s
+    icon: speaker
+    caption: pour le son, environ
+  text: Le son du tonnerre parcourt environ 1 kilomètre toutes les 3 secondes.
+  claims:
+  - C2
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: LA MÉTHODE
+    items:
+    - icon: bolt
+      text: Tu vois l'éclair
+    - icon: stopwatch
+      text: tu comptes les secondes
+      at: secondes
+    - icon: speaker
+      text: au tonnerre, tu divises par 3
+      at: divise
+  text: 'Donc : compte les secondes entre l''éclair et le tonnerre, puis divise par 3.'
+  claims:
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - '5'
+  scene:
+    type: number
+    kicker: 15 SECONDES ÷ 3
+    prefix: '≈ '
+    value: 5
+    unit: km
+    icon: bolt
+  text: 15 secondes ? L'éclair est tombé à environ 5 kilomètres.
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: PRUDENCE
+    icon: storm
+    label: JUSQU'À ≈ 16 KM
+    color: hot
+  text: 'Attention : la foudre peut frapper jusqu''à 16 kilomètres de l''orage.'
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: storm
+    big: Compte, puis divise par 3
+  text: Compte jusqu'au tonnerre. Divise par 3.
+  claims:
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

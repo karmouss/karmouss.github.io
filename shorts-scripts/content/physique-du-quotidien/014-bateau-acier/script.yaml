@@ -1,0 +1,163 @@
+title_working: Pourquoi un bateau en acier flotte-t-il alors qu'un bloc d'acier coule ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - flotte
+  scene:
+    type: compare
+    kicker: MÊME ACIER
+    left:
+      icon: steel_block
+      label: bloc
+      value: coule
+      color: muted
+    right:
+      icon: boat
+      label: coque
+      value: flotte
+      color: cold
+    winner: right
+    at: flotte
+  text: Un bloc d'acier coule. Un paquebot en acier flotte.
+  claims:
+  - C5
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: bars
+    kicker: MASSE VOLUMIQUE
+    unit: kg/m³
+    items:
+    - label: acier
+      value: 7800
+      color: muted
+    - label: eau
+      value: 1000
+      color: cold
+      at: eau
+  text: Et l'acier est près de 8 fois plus dense que l'eau.
+  claims:
+  - C2
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: COMMENT ?
+    icon: boat
+  text: Alors comment des milliers de tonnes d'acier tiennent-elles sur l'eau ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - forme
+  scene:
+    type: icon
+    kicker: LA FORME
+    icon: boat
+    label: LA COQUE DÉPLACE L'EAU
+    at: repousse
+  text: 'Tout est dans la forme : la coque, pleine d''air, repousse un énorme volume d''eau.'
+  claims:
+  - C5
+  - C1
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: ARCHIMÈDE
+    icon: boat
+    arrows:
+    - dir: down
+      label: poids
+      color: hot
+      size: 0.45
+    - dir: up
+      label: poussée
+      color: cold
+      size: 0.6
+      at: haut
+  text: Et l'eau pousse vers le haut avec une force égale au poids de l'eau déplacée.
+  claims:
+  - C1
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: EN BLOC
+    value: 1280
+    unit: m³
+    icon: steel_block
+    caption: d'eau déplacée par 10 000 t d'acier
+  text: 10 000 tonnes d'acier en bloc ne déplacent que 1 280 mètres cubes d'eau. Ça coule.
+  claims:
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - '9'
+  scene:
+    type: number
+    kicker: EN COQUE
+    value: 100000
+    unit: m³
+    icon: boat
+    caption: 'd''eau déplaçable : il porte 9 fois son poids'
+  text: 'En coque, le même acier peut déplacer 100 000 mètres cubes : il flotte, et porte 9 fois son poids.'
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: boat
+    big: Même acier, autre forme
+  text: Même acier. C'est la forme qui change tout.
+  claims:
+  - C5
+  sfx:
+  - at: 0.0
+    kind: impact

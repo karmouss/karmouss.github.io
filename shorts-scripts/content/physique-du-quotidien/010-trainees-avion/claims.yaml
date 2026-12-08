@@ -1,0 +1,92 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  scijinks:
+    type: institutional_page
+    title: Contrail simulation — What are contrails?
+    authors:
+    - NOAA SciJinks
+    venue: NOAA
+    year: s.d.
+    doi: null
+    url: https://scijinks.gov/contrail-simulation
+    accessed: '2026-12-08'
+  faa:
+    type: institutional_page
+    title: Contrails
+    authors:
+    - Federal Aviation Administration
+    venue: FAA
+    year: s.d.
+    doi: null
+    url: https://www.faa.gov/contrails
+    accessed: '2026-12-08'
+  faa_fact:
+    type: report
+    title: Aircraft Contrails Factsheet
+    authors:
+    - EPA
+    - FAA
+    - NASA
+    - NOAA
+    venue: FAA
+    year: s.d.
+    doi: null
+    url: https://www.faa.gov/contrails/fact-sheet
+    accessed: '2026-12-08'
+  metoffice:
+    type: institutional_page
+    title: Contrails or condensation trails
+    authors:
+    - Met Office
+    venue: Met Office
+    year: s.d.
+    doi: null
+    url: https://www.metoffice.gov.uk/learning/clouds/other-clouds/contrails
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: Les traînées de condensation sont surtout faites de cristaux de glace, pas de fumée.
+    sources:
+    - scijinks
+    - faa_fact
+    evidence: established
+    excerpt: 'NOAA : ce sont surtout des cristaux de glace.'
+    status: verified
+  C2:
+    text: 'Les réacteurs rejettent des gaz chauds et humides : la combustion du carburant produit de la vapeur d''eau.'
+    sources:
+    - faa
+    evidence: established
+    excerpt: 'FAA : échappement chaud et humide, vapeur d''eau des moteurs.'
+    status: verified
+  C3:
+    text: À l'altitude de croisière, l'air peut descendre jusqu'à −70 °F, soit environ −57 °C.
+    sources:
+    - faa_fact
+    evidence: measurement
+    excerpt: 'FAA (fiche) : températures pouvant atteindre −70 °F.'
+    status: verified
+  C4:
+    text: La vapeur se condense sur de fines particules en gouttelettes qui gèlent vite en cristaux de glace.
+    sources:
+    - faa_fact
+    evidence: established
+    excerpt: 'FAA : condensation sur des particules, gouttelettes qui gèlent en cristaux.'
+    status: verified
+  C5:
+    text: C'est le même phénomène que la buée de notre souffle par une froide journée d'hiver.
+    sources:
+    - faa
+    evidence: established
+    excerpt: 'FAA : comparable au souffle visible par temps froid.'
+    status: verified
+  C6:
+    text: Si l'air est très sec, les cristaux se subliment et la traînée disparaît ; s'il est humide, elle persiste et s'étale.
+    sources:
+    - metoffice
+    evidence: established
+    excerpt: 'Met Office : air sec, sublimation ; air humide, la traînée reste et s''étale.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

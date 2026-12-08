@@ -1,0 +1,43 @@
+id: 021-mer-salee
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi l'eau de mer est-elle salée ?
+niche: physique-du-quotidien
+status: queued
+priority: 78
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: Réponse surprenante.
+  retention:
+    score: 8
+    why: Question rivières douces.
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 8
+    why: Érosion, ions.
+  originality:
+    score: 7
+    why: Angle 4 milliards de tonnes.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 7
+    why: Étapes.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Le sel de la mer vient… des roches.
+  technique: fait_contre_intuitif
+  visual: roche, mer
+  claims:
+  - C2

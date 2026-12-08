@@ -1,0 +1,220 @@
+icons:
+- balloon
+- boat
+- bolt
+- bubble
+- bulb
+- charges
+- cloud
+- cup
+- drop
+- earth
+- flame
+- gauge
+- glass
+- ice_cube
+- magnifier
+- microwave
+- molecule
+- moon
+- mountain
+- plane
+- planet
+- pot
+- rainbow
+- rock
+- ruler
+- salt
+- sea
+- snowflake
+- speaker
+- star
+- steel_block
+- stopwatch
+- storm
+- straw_glass
+- sun
+- sunset
+- thermometer
+- thermos
+- tire
+scene_types:
+- title
+- icon
+- compare
+- number
+- bars
+- steps
+- particles
+- wave
+- ray
+- scatter
+- arrows
+- outro
+hook_techniques:
+- question_inattendue
+- paradoxe
+- fait_contre_intuitif
+- comparaison
+- probleme_mysterieux
+- phenomene_meconnu
+- revelation_visuelle
+- experience_de_pensee
+- changement_echelle
+- demonstration
+evidence:
+- established
+- review
+- measurement
+- model
+- standard
+- calculation
+sfx:
+- whoosh
+- impact
+- impact_soft
+- frost
+- riser
+- ticks
+- hiss
+- sizzle
+colors:
+- text
+- muted
+- cold
+- warm
+- hot
+- accent
+- panel
+- ice
+- ice2
+- water
+- water2
+- glass
+- sun
+- sun2
+- steel
+- steel2
+- white
+- cloud
+- cloud2
+- rock
+- green
+- blue
+- violet
+- red
+- yellow
+- moon
+ethics:
+  clickbait:
+  - choquant
+  - personne ne te dit
+  - on vous cache
+  - tu ne vas pas croire
+  - incroyable mais vrai
+  - le gouvernement cache
+  - 100% garanti
+  - secret que
+  fear_markers:
+  - tu vas mourir
+  - danger mortel
+  - catastrophe imminente
+  - fin du monde
+  religious_markers:
+  - coran
+  - sourate
+  - verset
+  - hadith
+  - le prophète
+  - allah a dit
+  - fatwa
+  - halal
+  - haram
+  promotion_markers:
+  - achète
+  - achetez
+  - code promo
+  - lien en bio
+  - lien en description
+  - profite
+  - offre
+  - inscris-toi
+  - inscrivez-vous
+  - sponsorisé
+  - partenariat
+  - -%
+  - promo
+  - télécharge
+  - abonne-toi à
+  categories:
+    alcool:
+    - alcool
+    - bière
+    - vin
+    - whisky
+    - vodka
+    - rhum
+    - champagne
+    - cocktail
+    - apéro
+    - beer
+    - wine
+    - alcohol
+    drogues:
+    - cannabis
+    - cocaïne
+    - ecstasy
+    - drogue récréative
+    - weed
+    - marijuana
+    jeux_argent:
+    - casino
+    - paris sportifs
+    - pari en ligne
+    - poker
+    - loterie
+    - gratter
+    - betting
+    - gambling
+    - roulette
+    pornographie:
+    - porno
+    - pornographie
+    - sexe
+    - érotique
+    - nudité
+    - nude
+    - porn
+    - onlyfans
+    riba:
+    - crédit à la consommation
+    - prêt à intérêt
+    - intérêts composés
+    - taux d'intérêt
+    - leasing
+    - usure
+    - trading à effet de levier
+    escroquerie:
+    - argent facile
+    - devenir riche
+    - schéma de ponzi
+    - pyramide
+    - get rich quick
+    occultisme:
+    - sorcellerie
+    - magie noire
+    - voyance
+    - tarot
+    - horoscope
+    - astrologie
+    - divination
+    - médium
+    - envoûtement
+    violence_gratuite:
+    - gore
+    - torture
+    - massacre
+    haine:
+    - sale race
+    - inférieur par nature
+    - vermine

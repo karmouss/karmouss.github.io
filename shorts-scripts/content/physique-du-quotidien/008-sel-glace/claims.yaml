@@ -1,0 +1,80 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  fhwa:
+    type: report
+    title: Manual of Practice for an Effective Anti-icing Program — chemistry of deicers
+    authors:
+    - Federal Highway Administration
+    venue: U.S. Department of Transportation
+    year: 1996
+    doi: null
+    url: https://www.fhwa.dot.gov/publications/research/safety/95202/005.cfm
+    accessed: '2026-12-08'
+  mnltap:
+    type: institutional_page
+    title: SmartWinterSalt — Deicing use (homeowners)
+    authors:
+    - University of Minnesota LTAP
+    venue: University of Minnesota
+    year: s.d.
+    doi: null
+    url: https://mnltap.umn.edu/guides/smartwintersalt/homeowners/pavement/deicing-use
+    accessed: '2026-12-08'
+  sciam:
+    type: article
+    title: Salt Doesn't Melt Ice—Here's How It Makes Winter Streets Safer
+    authors:
+    - Julie Pollock
+    venue: Scientific American (The Conversation)
+    year: s.d.
+    doi: null
+    url: https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: L'eau salée gèle à une température plus basse que l'eau pure (0 °C).
+    sources:
+    - fhwa
+    - sciam
+    evidence: established
+    excerpt: 'FHWA : une saumure a un point de congélation inférieur à 0 °C.'
+    status: verified
+  C2:
+    text: Le sel gêne les molécules d'eau qui doivent former les cristaux de glace.
+    sources:
+    - sciam
+    evidence: established
+    excerpt: 'SciAm : le sel entrave la formation des cristaux de glace.'
+    status: verified
+  C3:
+    text: 'Le point de congélation d''une saumure baisse avec sa concentration jusqu''au point eutectique : 23 % de NaCl,
+      environ −21 °C.'
+    sources:
+    - fhwa
+    evidence: measurement
+    excerpt: 'FHWA : composition eutectique 23 % NaCl, gel vers −21 °C.'
+    status: verified
+  C4:
+    text: En dessous d'environ −21 °C (−6 °F), le sel de déneigement ne fonctionne plus du tout.
+    sources:
+    - mnltap
+    evidence: measurement
+    excerpt: 'U. Minnesota : en dessous de −6 °F (température eutectique), il ne fonctionne plus.'
+    status: verified
+  C5:
+    text: En pratique, le sel gemme est efficace jusqu'à environ −9 °C (15 °F) ; plus froid, il agit très lentement.
+    sources:
+    - mnltap
+    evidence: measurement
+    excerpt: 'U. Minnesota : efficace jusqu''à environ 15 °F, très lent en dessous.'
+    status: verified
+  C6:
+    text: Le sel a besoin d'un peu d'eau liquide pour se dissoudre et former une saumure.
+    sources:
+    - sciam
+    evidence: established
+    excerpt: 'SciAm : le salage s''appuie sur la chaleur de la route pour faire fondre un peu de neige et former la saumure.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

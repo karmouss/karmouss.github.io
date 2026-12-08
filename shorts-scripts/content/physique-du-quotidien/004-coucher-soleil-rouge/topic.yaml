@@ -1,0 +1,44 @@
+id: 004-coucher-soleil-rouge
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi le coucher de soleil est-il rouge ?
+niche: physique-du-quotidien
+status: queued
+priority: 82
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: Phénomène admiré par tous.
+  retention:
+    score: 8
+    why: Lien surprenant avec le ciel bleu + Lune orange.
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 8
+    why: Trajet optique, diffusion.
+  originality:
+    score: 6
+    why: Angle « face cachée du ciel bleu ».
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 9
+    why: Faisceau qui rougit.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Physique stable.
+hooks:
+- text: 'Le même Soleil : blanc à midi, rouge le soir.'
+  technique: paradoxe
+  visual: soleil couchant
+  claims:
+  - C1
+  - C3

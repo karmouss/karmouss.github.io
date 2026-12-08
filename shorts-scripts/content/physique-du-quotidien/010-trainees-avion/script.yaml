@@ -1,0 +1,151 @@
+title_working: Pourquoi les avions laissent-ils des traînées blanches ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - glace
+  scene:
+    type: title
+    kicker: PAS DE LA FUMÉE
+    icon: plane
+    tint: cold
+  text: Ces traînées d'avion sont des nuages… de glace.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: DANS LE RÉACTEUR
+    icon: plane
+    label: VAPEUR D'EAU CHAUDE
+    color: warm
+  text: En brûlant son carburant, un réacteur rejette de la vapeur d'eau très chaude.
+  claims:
+  - C2
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: SOUDAIN BLANCHE ?
+    icon: cloud
+  text: Alors pourquoi cette vapeur devient-elle soudain toute blanche ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - glacial
+  scene:
+    type: number
+    kicker: EN ALTITUDE
+    from: 0
+    value: -57
+    unit: °C
+    color: cold
+    icon: thermometer
+    caption: température de l'air autour de l'avion, au plus froid
+  text: 'Parce qu''à l''altitude de croisière, l''air est glacial : jusqu''à moins 57 degrés.'
+  claims:
+  - C3
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: EN UNE SECONDE
+    items:
+    - icon: drop
+      text: la vapeur se condense
+      at: condense
+    - icon: snowflake
+      text: les gouttelettes gèlent
+      at: gèlent
+    - icon: cloud
+      text: une traînée de glace apparaît
+      at: cristaux
+  text: La vapeur s'y condense en gouttelettes, qui gèlent aussitôt en cristaux de glace.
+  claims:
+  - C4
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: COMME EN HIVER
+    icon: cloud
+    label: TON SOUFFLE QUI FUME
+  text: C'est le même effet que ton souffle qui fume en hiver.
+  claims:
+  - C5
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: SEC OU HUMIDE
+    left:
+      icon: sun
+      label: air sec
+      value: disparaît vite
+      color: accent
+    right:
+      icon: cloud
+      label: air humide
+      value: persiste
+      color: cold
+  text: Si l'air est sec, la traînée s'évapore vite. S'il est humide, elle reste et s'étale.
+  claims:
+  - C6
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: snowflake
+    big: Des nuages de glace
+  text: Ce n'est pas de la fumée. Ce sont des nuages de glace.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact

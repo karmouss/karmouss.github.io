@@ -1,0 +1,156 @@
+title_working: Comment un nuage de 500 tonnes peut-il flotter ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - '500'
+  scene:
+    type: title
+    kicker: UN NUAGE
+    icon: cloud
+    tint: cold
+  text: Un simple nuage pèse environ 500 tonnes.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: DANS CHAQUE M³
+    value: 0.5
+    decimals: 1
+    unit: g
+    icon: drop
+    caption: d'eau liquide dans un cumulus
+  text: Un cumulus d'un kilomètre de côté contient un demi-gramme d'eau par mètre cube.
+  claims:
+  - C2
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: 500 TONNES EN L'AIR ?
+    icon: cloud
+  text: Alors comment 500 tonnes d'eau tiennent-elles au-dessus de nos têtes ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - minuscules
+  scene:
+    type: particles
+    kicker: ÉPARPILLÉE
+    mode: gas
+    n: 60
+    heat: 0.05
+    color: cold
+    label: DES GOUTTELETTES MINUSCULES
+  text: Cette eau est éparpillée en milliards de gouttelettes minuscules.
+  claims:
+  - C5
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: SI LÉGÈRES
+    icon: drop
+    label: CHUTE TRÈS LENTE
+  text: Si légères qu'elles ne retombent que très, très lentement.
+  claims:
+  - C5
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: L'AIR QUI MONTE
+    icon: cloud
+    arrows:
+    - dir: up
+      label: air chaud ascendant
+      color: warm
+      size: 0.55
+    - dir: down
+      label: chute des gouttes
+      color: cold
+      size: 0.25
+  text: Et l'air chaud qui monte suffit à les maintenir là-haut.
+  claims:
+  - C4
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: MOINS DENSE
+    left:
+      icon: cloud
+      label: air du nuage
+      value: moins dense
+      color: cold
+    right:
+      icon: sun
+      label: air sec
+      value: plus dense
+      color: accent
+    winner: left
+    at: flotte
+  text: 'Surtout, l''air humide du nuage est moins dense que l''air sec autour : il flotte dessus.'
+  claims:
+  - C3
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: cloud
+    big: 500 tonnes qui flottent
+  text: 500 tonnes… qui flottent.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

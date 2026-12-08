@@ -1,0 +1,83 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  lumen_bp:
+    type: textbook
+    title: Introductory Chemistry — Boiling Point
+    authors:
+    - Lumen Learning (CK-12)
+    venue: Lumen Learning
+    year: s.d.
+    doi: null
+    url: https://courses.lumenlearning.com/umes-cheminter/chapter/boiling-point/
+    accessed: '2026-12-08'
+  wiki_alt:
+    type: encyclopedia
+    title: High-altitude cooking
+    authors:
+    - Wikipédia (contributeurs)
+    venue: Wikipedia
+    year: s.d.
+    doi: null
+    url: https://en.wikipedia.org/wiki/High-altitude_cooking
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: Au niveau de la mer, l'eau bout à 100 °C.
+    sources:
+    - lumen_bp
+    evidence: established
+    excerpt: 'Lumen : l''eau bout à 100 °C au niveau de la mer.'
+    status: verified
+  C2:
+    text: Un liquide bout quand la pression de sa vapeur égale la pression extérieure.
+    sources:
+    - lumen_bp
+    evidence: established
+    excerpt: 'Lumen : le point d''ébullition est atteint quand la pression de vapeur égale la pression externe.'
+    status: verified
+  C3:
+    text: La pression atmosphérique diminue avec l'altitude, ce qui abaisse le point d'ébullition.
+    sources:
+    - wiki_alt
+    evidence: established
+    excerpt: 'Wikipedia : point d''ébullition plus bas en altitude, du fait de la pression atmosphérique réduite.'
+    status: verified
+  C4:
+    text: Au sommet de l'Everest (8 848 m), l'eau bout vers 70 °C, soit environ 30 °C de moins qu'au niveau de la mer.
+    sources:
+    - lumen_bp
+    evidence: measurement
+    excerpt: 'Lumen : sur l''Everest (8 848 m), le point d''ébullition n''est que d''environ 70 °C.'
+    status: verified
+  C5:
+    text: Le point d'ébullition baisse d'environ 0,5 °C tous les 152,4 m, soit environ 1 °C tous les 300 m ; vers 2 438 m,
+      l'eau bout à environ 92 °C.
+    sources:
+    - wiki_alt
+    evidence: measurement
+    excerpt: ''
+    status: verified
+    check:
+      fn: ratio
+      args:
+        a: 152.4
+        b: 0.5
+      expect: 304.8
+      tol: 0.5
+  C6:
+    text: En altitude, les aliments bouillis cuisent moins bien sans compensation (cuisson plus longue).
+    sources:
+    - wiki_alt
+    evidence: established
+    excerpt: 'Wikipedia : sans autocuiseur, les aliments bouillis peuvent rester insuffisamment cuits.'
+    status: verified
+  C7:
+    text: Un autocuiseur (cocotte-minute) augmente la pression dans le récipient et donc la température de cuisson.
+    sources:
+    - wiki_alt
+    evidence: established
+    excerpt: 'Wikipedia : autocuiseur, pression plus élevée, températures plus élevées.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

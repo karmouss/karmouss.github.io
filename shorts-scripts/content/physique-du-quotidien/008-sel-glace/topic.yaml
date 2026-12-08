@@ -1,0 +1,43 @@
+id: 008-sel-glace
+channel: physique-du-quotidien
+language: fr
+question: Comment le sel fait-il fondre la glace ?
+niche: physique-du-quotidien
+status: queued
+priority: 78
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: 'Paradoxe : fondre sans chaleur.'
+  retention:
+    score: 8
+    why: Limite chiffrée.
+  shareability:
+    score: 8
+    why: Utile en hiver.
+  educational:
+    score: 8
+    why: Abaissement du point de congélation.
+  originality:
+    score: 6
+    why: Angle limite −21 °C.
+  audience_fit:
+    score: 9
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Ions qui gênent le cristal.
+  economic:
+    score: 5
+    why: Saisonnier.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Le sel ne chauffe pas la glace. Pourtant, elle fond.
+  technique: paradoxe
+  visual: salière, glace
+  claims:
+  - C1

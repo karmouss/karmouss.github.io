@@ -1,0 +1,87 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  usgs_density:
+    type: institutional_page
+    title: Water Density
+    authors:
+    - USGS Water Science School
+    venue: U.S. Geological Survey
+    year: s.d.
+    doi: null
+    url: https://www.usgs.gov/water-science-school/science/water-density
+    accessed: '2026-12-08'
+  usgs_iceberg:
+    type: institutional_page
+    title: Ninety percent of an iceberg is below the waterline (image, crédit NOAA)
+    authors:
+    - USGS
+    - NOAA
+    venue: U.S. Geological Survey
+    year: s.d.
+    doi: null
+    url: https://www.usgs.gov/media/images/ninety-percent-iceberg-below-waterline
+    accessed: '2026-12-08'
+  os_archimedes:
+    type: textbook
+    title: University Physics Volume 1 — 14.4 Archimedes' Principle and Buoyancy
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2016
+    doi: null
+    url: https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: La glace flotte sur l'eau parce qu'elle est moins dense que l'eau liquide.
+    sources:
+    - usgs_density
+    evidence: established
+    excerpt: 'USGS : la glace est moins dense que l''eau liquide, d''où les glaçons qui flottent.'
+    status: verified
+  C2:
+    text: En gelant, la masse volumique de l'eau diminue d'environ 9 %.
+    sources:
+    - usgs_density
+    evidence: measurement
+    excerpt: 'USGS : à la congélation, la densité diminue d''environ 9 pour cent.'
+    status: verified
+  C3:
+    text: Dans la glace, les molécules d'eau forment un réseau qui les tient plus écartées que dans le liquide.
+    sources:
+    - usgs_density
+    evidence: established
+    excerpt: 'USGS : l''arrangement en réseau écarte davantage les molécules que dans le liquide.'
+    status: verified
+  C4:
+    text: Environ 90 % du volume d'un iceberg se trouve sous la surface de l'eau (environ 10 % au-dessus).
+    sources:
+    - usgs_iceberg
+    - usgs_density
+    evidence: measurement
+    excerpt: 'USGS/NOAA : 90 % de l''iceberg sous la ligne de flottaison.'
+    status: verified
+  C5:
+    text: La poussée d'Archimède est égale au poids du fluide déplacé ; un objet moins dense que le liquide flotte.
+    sources:
+    - os_archimedes
+    evidence: established
+    excerpt: 'OpenStax 14.4 : la poussée égale le poids du fluide déplacé.'
+    status: verified
+  C6:
+    text: Dans la plupart des substances, le solide est plus dense que le liquide ; l'eau fait exception.
+    sources:
+    - usgs_density
+    evidence: established
+    excerpt: 'USGS : dans la plupart des substances, les solides sont plus denses.'
+    status: verified
+  C7:
+    text: 'L''eau vers 4 °C est plus dense que l''eau à 0 °C : dans un lac, la plus dense descend sous la moins dense.'
+    sources:
+    - usgs_density
+    evidence: measurement
+    excerpt: 'USGS : l''eau à 4 °C est plus dense qu''à 0 °C ; dans les lacs, elle descend.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

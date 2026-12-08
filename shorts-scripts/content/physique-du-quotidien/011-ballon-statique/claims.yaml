@@ -1,0 +1,78 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  nsta:
+    type: institutional_page
+    title: 'Q: What Is Static Electricity, and How Can I See Its Effects?'
+    authors:
+    - National Science Teaching Association
+    venue: NSTA
+    year: s.d.
+    doi: null
+    url: https://www.nsta.org/q-what-static-electricity-and-how-can-i-see-its-effects
+    accessed: '2026-12-08'
+  umd:
+    type: institutional_page
+    title: 'Demo highlight: charged balloon'
+    authors:
+    - University of Maryland Physics Lecture Demonstration Facility
+    venue: University of Maryland
+    year: s.d.
+    doi: null
+    url: https://lecdem.physics.umd.edu/tools-and-resources/lecdem-blog/630-demo-highlight-charged-balloon-blog.html
+    accessed: '2026-12-08'
+  scibuddies:
+    type: institutional_page
+    title: Rubbing Up Against Static Electricity
+    authors:
+    - Science Buddies
+    venue: Science Buddies
+    year: s.d.
+    doi: null
+    url: https://www.sciencebuddies.org/stem-activities/rubbing-up-against-static-electricity
+    accessed: '2026-12-08'
+  os_static:
+    type: textbook
+    title: College Physics for AP Courses — 18.1 Static Electricity and Charge
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2015
+    doi: null
+    url: https://openstax.org/books/college-physics-ap-courses/pages/18-1-static-electricity-and-charge-conservation-of-charge
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'En frottant un ballon sur des cheveux, des électrons passent des cheveux au ballon : le ballon devient négatif,
+      les cheveux positifs.'
+    sources:
+    - nsta
+    evidence: established
+    excerpt: 'NSTA : les électrons passent des cheveux au ballon, chargé négativement.'
+    status: verified
+  C2:
+    text: Les charges opposées s'attirent ; les charges de même signe se repoussent.
+    sources:
+    - nsta
+    - os_static
+    evidence: established
+    excerpt: 'NSTA : charges opposées, attraction.'
+    status: verified
+  C3:
+    text: 'Près d''un mur neutre, la charge du ballon réarrange les charges du mur (influence) : celles de même signe s''éloignent
+      un peu, les opposées se rapprochent, et le ballon reste collé.'
+    sources:
+    - umd
+    - scibuddies
+    evidence: established
+    excerpt: 'UMD : déséquilibre de charge induit, le ballon s''accroche au mur.'
+    status: verified
+  C4:
+    text: Le mur est isolant, la charge ne s'écoule donc pas tout de suite ; un métal, conducteur, l'évacuerait.
+    sources:
+    - scibuddies
+    evidence: established
+    excerpt: 'Science Buddies : le mur isolant ne décharge pas aussitôt ; le métal est conducteur.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

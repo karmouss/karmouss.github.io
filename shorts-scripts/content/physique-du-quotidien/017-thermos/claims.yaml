@@ -1,0 +1,69 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  usyd:
+    type: teaching_material
+    title: Thermos Flask (activité de physique thermique)
+    authors:
+    - School of Physics, University of Sydney
+    venue: University of Sydney
+    year: s.d.
+    doi: null
+    url: https://www.physics.usyd.edu.au/super/physics_tut/activities/Thermal_Physics/Thermos_Flask.doc
+    accessed: '2026-12-08'
+  britannica:
+    type: encyclopedia
+    title: Vacuum flask
+    authors:
+    - Encyclopaedia Britannica
+    venue: Encyclopaedia Britannica
+    year: s.d.
+    doi: null
+    url: https://www.britannica.com/technology/vacuum-flask
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'La chaleur se transmet de 3 façons : conduction, convection et rayonnement.'
+    sources:
+    - usyd
+    evidence: established
+    excerpt: 'U. Sydney : les trois modes de transfert thermique affectés par le thermos.'
+    status: verified
+  C2:
+    text: Un thermos possède 2 parois séparées par un espace dont on a retiré l'air (vide).
+    sources:
+    - britannica
+    - usyd
+    evidence: established
+    excerpt: 'Britannica : récipient à double paroi, espace entre les parois vidé.'
+    status: verified
+  C3:
+    text: Le vide empêche le transfert de chaleur par conduction et par convection.
+    sources:
+    - usyd
+    evidence: established
+    excerpt: 'U. Sydney : le vide empêche la conduction et la convection.'
+    status: verified
+  C4:
+    text: Les parois argentées renvoient la chaleur rayonnée vers l'intérieur.
+    sources:
+    - usyd
+    evidence: established
+    excerpt: 'U. Sydney : les parois argentées réfléchissent la chaleur rayonnée.'
+    status: verified
+  C5:
+    text: 'Il reste de petites fuites : là où les 2 parois se rejoignent au goulot, et par le bouchon.'
+    sources:
+    - usyd
+    evidence: established
+    excerpt: 'U. Sydney : la conduction ne se fait qu''où les parois se rejoignent ; bouchon épais.'
+    status: verified
+  C6:
+    text: 'Le thermos garde aussi bien le froid que le chaud : il marche dans les 2 sens.'
+    sources:
+    - usyd
+    evidence: established
+    excerpt: 'U. Sydney : garde les boissons chaudes ou froides.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

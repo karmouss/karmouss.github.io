@@ -1,0 +1,165 @@
+title_working: Pourquoi l'eau de mer est-elle salée ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - roches
+  scene:
+    type: title
+    kicker: D'OÙ VIENT LE SEL ?
+    icon: rock
+    tint: cold
+  text: Le sel de la mer vient… des roches.
+  claims:
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: PAR KILO D'EAU DE MER
+    prefix: '≈ '
+    value: 35
+    unit: g
+    icon: salt
+    caption: de sels dissous
+  text: Chaque kilo d'eau de mer contient environ 35 grammes de sels dissous.
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: ET LES RIVIÈRES ?
+    icon: drop
+  text: Mais si les rivières sont douces, d'où vient tout ce sel ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - pluie
+  scene:
+    type: steps
+    kicker: LA PLUIE RONGE
+    items:
+    - icon: cloud
+      text: la pluie, légèrement acide
+    - icon: rock
+      text: ronge les roches
+      at: ronge
+    - icon: drop
+      text: et emporte leurs sels
+      at: roches
+  text: De la pluie. Légèrement acide, elle ronge lentement les roches.
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: CHAQUE ANNÉE
+    prefix: '≈ '
+    value: 4
+    unit: milliards de t
+    icon: drop
+    caption: de sels dissous charriés vers l'océan
+  text: 'Les rivières emportent ces sels vers la mer : environ 4 milliards de tonnes par an.'
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: DES RIVIÈRES DOUCES
+    icon: drop
+    label: RENOUVELÉES PAR LA PLUIE
+  text: Elles restent douces, car la pluie les renouvelle sans cesse.
+  claims:
+  - C4
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: L'OCÉAN GARDE TOUT
+    icon: sea
+    label: LE SEL S'ACCUMULE
+  text: 'Mais l''océan, lui, garde tout : au fil du temps, le sel s''y est accumulé.'
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: bars
+    kicker: IONS DE L'OCÉAN
+    unit: '%'
+    items:
+    - label: sodium + chlorure
+      value: 85
+      color: cold
+    - label: autres ions
+      value: 15
+      color: muted
+  text: Et ce sel, c'est surtout du sodium et du chlorure… comme ton sel de cuisine.
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: rock
+    big: Le sel de la mer vient des roches
+  text: Le sel de la mer… vient des roches.
+  claims:
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

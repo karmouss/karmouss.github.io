@@ -1,0 +1,181 @@
+title_working: Comment un thermos garde-t-il le café chaud ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - emprisonne
+  scene:
+    type: title
+    kicker: AUCUNE CHALEUR
+    icon: thermos
+    tint: warm
+  text: Ton thermos ne produit aucune chaleur. Il l'emprisonne.
+  claims:
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: 3 FAÇONS DE FUIR
+    items:
+    - icon: thermometer
+      text: 'Conduction : par contact'
+      at: conduction
+    - icon: cloud
+      text: 'Convection : par l''air qui bouge'
+      at: convection
+    - icon: sun
+      text: 'Rayonnement : à distance'
+      at: rayonnement
+  text: 'La chaleur fuit de trois façons : conduction, convection et rayonnement.'
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: TOUT BLOQUER ?
+    icon: cup
+  text: Alors, comment bloquer les trois à la fois ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - vide
+  scene:
+    type: particles
+    kicker: LE VIDE
+    boxes:
+    - mode: gas
+      n: 40
+      heat: 0.6
+      label: DE L'AIR
+      color: warm
+    - mode: gas
+      n: 3
+      heat: 0.6
+      label: LE VIDE
+      color: cold
+      at: rien
+  text: Avec du vide. Un thermos, c'est deux parois séparées par presque rien.
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: SANS MATIÈRE
+    icon: thermos
+    label: NI CONDUCTION, NI CONVECTION
+  text: Sans matière, la chaleur ne peut plus passer par contact, ni par courants d'air.
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: EFFET MIROIR
+    icon: thermos
+    arrows:
+    - dir: left
+      label: renvoyé
+      color: warm
+      size: 0.35
+    - dir: right
+      label: renvoyé
+      color: warm
+      size: 0.35
+  text: Et les parois argentées renvoient le rayonnement, comme un miroir.
+  claims:
+  - C4
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LES SEULES FUITES
+    icon: thermos
+    label: GOULOT ET BOUCHON
+  text: 'Il ne reste que de petites fuites : par le goulot et le bouchon.'
+  claims:
+  - C5
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: DANS LES 2 SENS
+    vs_text: '&'
+    left:
+      icon: cup
+      label: chaud
+      value: reste chaud
+      color: warm
+    right:
+      icon: ice_cube
+      label: froid
+      value: reste froid
+      color: cold
+  text: 'Et ça marche dans les deux sens : ta boisson froide reste froide.'
+  claims:
+  - C6
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: thermos
+    big: La chaleur, emprisonnée
+  text: Aucune chaleur produite. Juste emprisonnée.
+  claims:
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

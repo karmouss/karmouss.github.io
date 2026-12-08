@@ -1,0 +1,178 @@
+title_working: Pourquoi l'eau bout-elle à plus basse température en montagne ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - '70'
+  scene:
+    type: title
+    kicker: EVEREST
+    icon: mountain
+    tint: cold
+  text: Au sommet de l'Everest, l'eau bout à 70 degrés.
+  claims:
+  - C4
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: MÊME EAU
+    left:
+      icon: sea
+      label: bord de mer
+      value: 100 °C
+      color: warm
+    right:
+      icon: mountain
+      label: Everest
+      value: ≈ 70 °C
+      color: cold
+  text: Pourtant, au bord de la mer, il faut 100 degrés pour la faire bouillir.
+  claims:
+  - C1
+  - C4
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.2
+  scene:
+    type: title
+    kicker: 30 °C PLUS TÔT ?
+    icon: pot
+  text: Comment la même eau peut-elle bouillir 30 degrés plus tôt ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - égaler
+  scene:
+    type: arrows
+    kicker: LE VRAI SECRET
+    icon: pot
+    arrows:
+    - dir: up
+      label: pression de la vapeur
+      color: cold
+      size: 0.5
+    - dir: down
+      label: pression de l'air
+      color: accent
+      size: 0.5
+      at: pression
+  text: Bouillir, ce n'est pas atteindre 100 degrés. C'est égaler la pression de l'air.
+  claims:
+  - C2
+  - C1
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: particles
+    kicker: MOINS D'AIR EN HAUT
+    boxes:
+    - mode: gas
+      n: 46
+      label: EN BAS
+      color: accent
+      heat: 0.5
+    - mode: gas
+      n: 14
+      label: EN ALTITUDE
+      color: cold
+      heat: 0.5
+  text: Plus tu montes, moins il y a d'air au-dessus de toi pour appuyer.
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: −1 °C TOUS LES
+    value: 300
+    unit: m
+    caption: d'altitude, environ
+    icon: mountain
+  text: 'Les bulles se forment donc plus tôt : environ 1 degré de moins tous les 300 mètres.'
+  claims:
+  - C5
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: EN CUISINE
+    icon: pot
+    label: CUISSON PLUS LENTE
+  text: 'Résultat : en altitude, les pâtes et le riz cuisent beaucoup plus lentement.'
+  claims:
+  - C6
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LA PARADE
+    icon: thermometer
+    level: 0.85
+    label: PLUS DE PRESSION = PLUS CHAUD
+    color: hot
+  text: 'La parade ? La cocotte-minute : plus de pression, donc une eau plus chaude.'
+  claims:
+  - C7
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: mountain
+    big: 70 °C au sommet de l'Everest
+  text: 70 degrés au sommet de l'Everest.
+  claims:
+  - C4
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

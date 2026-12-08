@@ -1,0 +1,77 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  nasa_blue:
+    type: institutional_page
+    title: Why Is the Sky Blue?
+    authors:
+    - NASA Space Place
+    venue: NASA
+    year: s.d.
+    doi: null
+    url: https://spaceplace.nasa.gov/blue-sky/en/
+    accessed: '2026-12-08'
+  nws_sky:
+    type: institutional_page
+    title: Why is the sky blue? (Why are sunrises and sunsets red?)
+    authors:
+    - NWS Flagstaff
+    venue: National Weather Service
+    year: s.d.
+    doi: null
+    url: https://www.weather.gov/fgz/SkyBlue
+    accessed: '2026-12-08'
+  spc_corfidi:
+    type: institutional_page
+    title: The Colors of Sunset and Twilight
+    authors:
+    - Stephen F. Corfidi
+    venue: NOAA/NWS Storm Prediction Center
+    year: 2014
+    doi: null
+    url: https://www.spc.noaa.gov/publications/corfidi/sunset/
+    accessed: '2026-12-08'
+  nasa_moon:
+    type: institutional_page
+    title: 'The Moon Illusion: Why Does the Moon Look So Big Sometimes?'
+    authors:
+    - NASA Science
+    venue: NASA
+    year: s.d.
+    doi: null
+    url: https://science.nasa.gov/earth/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: Quand le Soleil est bas, sa lumière traverse beaucoup plus d'atmosphère qu'à midi.
+    sources:
+    - nasa_blue
+    - spc_corfidi
+    evidence: established
+    excerpt: 'NASA : la lumière venant de bas dans le ciel a traversé encore plus d''air.'
+    status: verified
+  C2:
+    text: Sur un long trajet, le bleu et le violet sont diffusés hors de la ligne de visée ; l'orange et le rouge continuent
+      vers l'observateur.
+    sources:
+    - nws_sky
+    evidence: established
+    excerpt: 'NWS : le bleu et le violet sont redirigés, le rose, l''orange et le rouge continuent.'
+    status: verified
+  C3:
+    text: 'Les couchers de soleil sont rouges parce que le ciel de jour est bleu : c''est la même diffusion.'
+    sources:
+    - spc_corfidi
+    evidence: established
+    excerpt: 'Corfidi (NOAA) : les couchers de soleil sont rouges parce que le ciel de jour est bleu.'
+    status: verified
+  C4:
+    text: 'Près de l''horizon, la Lune paraît orangée pour la même raison : sa lumière traverse plus d''atmosphère, le bleu
+      est diffusé.'
+    sources:
+    - nasa_moon
+    evidence: established
+    excerpt: 'NASA : trajet plus long dans l''atmosphère, les longueurs d''onde bleues sont diffusées.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

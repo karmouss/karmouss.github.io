@@ -1,0 +1,174 @@
+title_working: Pourquoi un ballon frotté colle-t-il au mur ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - colle
+  scene:
+    type: title
+    kicker: SANS COLLE
+    icon: balloon
+    tint: warm
+    color: red
+  text: Ce ballon colle au mur sans aucune colle.
+  claims:
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE FROTTEMENT
+    icon: charges
+    label: DES ÉLECTRONS CHANGENT DE CAMP
+    at: électrons
+  text: 'Frotte-le sur tes cheveux : il leur arrache des électrons au passage.'
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: ET LE MUR ?
+    icon: rock
+  text: Mais pourquoi un mur, lui, se laisserait-il attirer ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - repousse
+  scene:
+    type: compare
+    kicker: PAR INFLUENCE
+    vs_text: ↔
+    left:
+      icon: balloon
+      label: ballon
+      value: charge −
+      color: cold
+    right:
+      icon: rock
+      label: mur
+      value: électrons repoussés
+      color: muted
+  text: Le ballon, chargé négativement, repousse un peu les électrons du mur.
+  claims:
+  - C1
+  - C3
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: FACE À FACE
+    vs_text: ↔
+    left:
+      icon: balloon
+      label: ballon
+      value: −
+      color: cold
+    right:
+      icon: rock
+      label: surface du mur
+      value: +
+      color: red
+  text: Juste en face, la surface du mur devient légèrement positive.
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: ATTRACTION
+    icon: balloon
+    arrows:
+    - dir: right
+      label: attiré
+      color: accent
+      size: 0.5
+  text: 'Et les charges opposées s''attirent : le ballon reste collé.'
+  claims:
+  - C2
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: POURQUOI ÇA TIENT
+    icon: balloon
+    label: LE MUR EST ISOLANT
+    color: red
+  text: 'Ça tient, parce que le mur est isolant : la charge ne s''échappe pas tout de suite.'
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: SUR DU MÉTAL
+    icon: steel_block
+    label: LA CHARGE S'ENFUIT
+    color: muted
+  text: Sur du métal, la charge filerait aussitôt, et le ballon tomberait.
+  claims:
+  - C4
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: balloon
+    big: Pas de colle, juste des électrons
+    color: red
+  text: Pas de colle. Juste des électrons.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

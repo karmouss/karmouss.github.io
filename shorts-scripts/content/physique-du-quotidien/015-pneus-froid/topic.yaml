@@ -1,0 +1,44 @@
+id: 015-pneus-froid
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi les pneus se dégonflent-ils quand il fait froid ?
+niche: physique-du-quotidien
+status: queued
+priority: 74
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: Situation vécue l'hiver.
+  retention:
+    score: 7
+    why: Réponse simple.
+  shareability:
+    score: 8
+    why: Utile.
+  educational:
+    score: 8
+    why: Loi des gaz.
+  originality:
+    score: 7
+    why: Angle « pas de fuite ».
+  audience_fit:
+    score: 9
+    why: Conducteurs.
+  visual_feasibility:
+    score: 8
+    why: Molécules lentes/rapides.
+  economic:
+    score: 6
+    why: Saisonnier.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Ton pneu n'a pas crevé. Il a juste eu froid.
+  technique: fait_contre_intuitif
+  visual: pneu
+  claims:
+  - C1
+  - C4

@@ -1,0 +1,44 @@
+id: 018-mer-bleue
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi la mer est-elle bleue ?
+niche: physique-du-quotidien
+status: queued
+priority: 80
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: Idée reçue démontée.
+  retention:
+    score: 8
+    why: Twist océan profond noir.
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 8
+    why: Absorption.
+  originality:
+    score: 7
+    why: Angle verre vs océan.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Ondes absorbées.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: L'eau de ton verre est transparente. Celle de l'océan est bleue.
+  technique: paradoxe
+  visual: mer
+  claims:
+  - C1
+  - C4

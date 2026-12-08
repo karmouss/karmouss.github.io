@@ -1,0 +1,148 @@
+title_working: Pourquoi les étoiles scintillent-elles, mais pas les planètes ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - tremble
+  scene:
+    type: title
+    kicker: SCINTILLER ?
+    icon: star
+    tint: neutral
+  text: Les étoiles ne scintillent pas. C'est notre air qui tremble.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: DANS L'ESPACE
+    icon: star
+    label: UNE LUMIÈRE STABLE
+  text: Dans l'espace, les astronautes ne les voient pas scintiller.
+  claims:
+  - C5
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: ET D'ICI ?
+    icon: earth
+  text: Alors pourquoi, vues d'ici, clignotent-elles ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - dévient
+  scene:
+    type: steps
+    kicker: LA TRAVERSÉE
+    items:
+    - icon: star
+      text: la lumière arrive en ligne droite
+    - icon: cloud
+      text: l'air agité la dévie
+      at: couches
+    - icon: star
+      text: 'elle danse : l''étoile scintille'
+      at: dévient
+  text: Leur lumière traverse des couches d'air de températures différentes, qui la dévient sans cesse.
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: SCINTILLATION
+    icon: star
+    twinkle: 1.0
+    fx: pulse
+    label: PLUSIEURS FOIS PAR SECONDE
+  text: Le point lumineux saute légèrement, plusieurs fois par seconde.
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: COMME SOUS L'EAU
+    icon: sea
+    label: L'IMAGE ONDULE
+  text: Comme une pièce au fond d'une piscine, qui semble bouger.
+  claims:
+  - C6
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: ÉTOILE OU PLANÈTE
+    left:
+      icon: star
+      label: étoile
+      value: 'un point : scintille'
+      color: accent
+      twinkle: 1.0
+    right:
+      icon: planet
+      label: planète
+      value: 'un disque : stable'
+      color: warm
+  text: 'Les planètes, plus proches, sont de petits disques : leurs tremblements se compensent.'
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: star
+    big: C'est notre air qui tremble
+  text: Ce ne sont pas les étoiles. C'est notre air qui tremble.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact

@@ -1,0 +1,181 @@
+title_working: Pourquoi les glaçons flottent-ils sur l'eau ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - flotte
+  scene:
+    type: title
+    kicker: POURQUOI ?
+    icon: ice_cube
+    tint: cold
+  text: Un glaçon, c'est de l'eau… qui flotte sur l'eau.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis:
+    - Pas
+  scene:
+    type: compare
+    kicker: SOLIDE OU LIQUIDE ?
+    left:
+      icon: rock
+      label: solide ordinaire
+      value: coule
+      color: muted
+    right:
+      icon: ice_cube
+      label: glace
+      value: flotte
+      color: cold
+    winner: right
+    at: Pas
+  text: Presque tous les solides coulent dans leur propre liquide. Pas la glace.
+  claims:
+  - C6
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: PLUS LÉGÈRE ?
+    icon: molecule
+  text: Alors, comment de l'eau solide peut-elle être plus légère ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - réseau
+    - aéré
+  scene:
+    type: particles
+    kicker: EN GELANT
+    mode: liquid
+    to: solid_open
+    at: réseau
+    color: cold
+    label: UN RÉSEAU AÉRÉ
+    label_after: true
+    n: 36
+  text: En gelant, les molécules d'eau s'accrochent en un réseau très aéré.
+  claims:
+  - C3
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis:
+    - '9'
+  scene:
+    type: number
+    kicker: MOINS DENSE DE
+    value: 9
+    unit: '%'
+    icon: ice_cube
+    caption: la glace par rapport à l'eau liquide
+  text: 'Résultat : la glace est environ 9 % moins dense que l''eau liquide.'
+  claims:
+  - C2
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: arrows
+    kicker: ARCHIMÈDE
+    icon: ice_cube
+    arrows:
+    - dir: down
+      label: poids
+      color: hot
+      size: 0.45
+    - dir: up
+      label: poussée
+      color: cold
+      size: 0.6
+      at: haut
+  text: 'Et un objet moins dense que l''eau est poussé vers le haut : il flotte.'
+  claims:
+  - C5
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - caché
+  scene:
+    type: number
+    kicker: SOUS LA SURFACE
+    value: 90
+    unit: '%'
+    icon: sea
+    caption: du volume d'un iceberg
+  text: C'est pour ça que 90 % d'un iceberg reste caché sous la surface.
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: particles
+    kicker: 'LA PLUS DENSE : 4 °C'
+    mode: liquid
+    color: water
+    n: 30
+    label: ELLE DESCEND AU FOND
+    water: 1.0
+  text: Et dans un lac, l'eau à 4 °C, plus dense, descend au fond.
+  claims:
+  - C7
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: ice_cube
+    big: De l'eau qui flotte sur l'eau
+  text: De l'eau… qui flotte sur l'eau.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

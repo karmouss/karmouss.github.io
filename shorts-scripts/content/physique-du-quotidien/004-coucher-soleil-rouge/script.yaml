@@ -1,0 +1,185 @@
+title_working: Pourquoi le coucher de soleil est-il rouge ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - rouge
+  scene:
+    type: title
+    kicker: MÊME SOLEIL ?
+    icon: sunset
+    tint: warm
+    color: warm
+  text: 'Le même Soleil : blanc à midi, rouge le soir.'
+  claims:
+  - C1
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: MIDI OU SOIR
+    left:
+      icon: sun
+      label: midi
+      value: trajet court
+      color: accent
+    right:
+      icon: sunset
+      label: soir
+      value: trajet long
+      color: warm
+  text: Il ne change pas de couleur. C'est sa lumière qui change de trajet.
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: POURQUOI L'ORANGE ?
+    icon: sunset
+    color: warm
+  text: Alors pourquoi le soir vire-t-il à l'orange ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - beaucoup
+  scene:
+    type: scatter
+    kicker: UN TRAJET BIEN PLUS LONG
+    path: long
+    earth: true
+    label: LE BLEU SE PERD EN ROUTE
+  text: Le soir, sa lumière traverse beaucoup plus d'air avant d'arriver jusqu'à toi.
+  claims:
+  - C1
+  kw:
+    warm:
+    - air
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: EN CHEMIN
+    items:
+    - icon: sun
+      text: La lumière part blanche
+    - icon: molecule
+      text: l'air disperse le bleu
+      at: disperse
+    - icon: sunset
+      text: il reste l'orange et le rouge
+      at: côtés
+      color: warm
+  text: En route, l'air disperse presque tout le bleu sur les côtés.
+  claims:
+  - C2
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: wave
+    kicker: CE QUI RESTE
+    waves:
+    - wavelength: 200
+      color: warm
+      label: ORANGE
+    - wavelength: 240
+      color: red
+      label: ROUGE
+  text: Il ne reste que l'orange et le rouge, qui filent tout droit vers tes yeux.
+  claims:
+  - C2
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - face
+    - cachée
+  scene:
+    type: compare
+    kicker: MÊME CAUSE
+    vs_text: '='
+    left:
+      icon: earth
+      label: ciel bleu
+      color: cold
+    right:
+      icon: sunset
+      label: soleil rouge
+      color: warm
+  text: Un coucher de soleil rouge, c'est la face cachée du ciel bleu.
+  claims:
+  - C3
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: ET LA LUNE ?
+    icon: moon
+    label: MÊME RAISON
+    color: warm
+  text: Et la Lune qui se lève paraît orange pour exactement la même raison.
+  claims:
+  - C4
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: sunset
+    big: Même Soleil, autre trajet
+    color: warm
+  text: Même Soleil. Autre trajet.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

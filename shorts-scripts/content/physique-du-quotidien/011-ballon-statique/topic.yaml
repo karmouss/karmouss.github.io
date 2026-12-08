@@ -1,0 +1,43 @@
+id: 011-ballon-statique
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi un ballon frotté colle-t-il au mur ?
+niche: physique-du-quotidien
+status: queued
+priority: 77
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: Expérience d'enfance.
+  retention:
+    score: 8
+    why: Explication en 3 temps.
+  shareability:
+    score: 8
+    why: Reproductible à la maison.
+  educational:
+    score: 8
+    why: Charges, induction.
+  originality:
+    score: 6
+    why: Angle mur isolant / métal.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Charges + et −.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Ce ballon colle au mur sans aucune colle.
+  technique: demonstration
+  visual: ballon
+  claims:
+  - C3

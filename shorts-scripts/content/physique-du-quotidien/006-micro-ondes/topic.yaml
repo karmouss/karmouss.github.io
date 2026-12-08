@@ -1,0 +1,43 @@
+id: 006-micro-ondes
+channel: physique-du-quotidien
+language: fr
+question: Comment un four à micro-ondes chauffe-t-il les aliments ?
+niche: physique-du-quotidien
+status: queued
+priority: 84
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 9
+    why: Objet du quotidien mystérieux.
+  retention:
+    score: 8
+    why: Idée reçue « radioactif » démontée.
+  shareability:
+    score: 8
+    why: Utile (temps de repos).
+  educational:
+    score: 8
+    why: Ondes, molécules, conduction.
+  originality:
+    score: 6
+    why: Angle profondeur + repos.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Molécules agitées.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 9
+    why: Stable.
+hooks:
+- text: Ton micro-ondes ne chauffe pas l'air. Il secoue l'eau.
+  technique: fait_contre_intuitif
+  visual: micro-ondes
+  claims:
+  - C2

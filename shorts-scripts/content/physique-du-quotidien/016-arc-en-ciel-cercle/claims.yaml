@@ -1,0 +1,91 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  hyper:
+    type: institutional_page
+    title: Primary Rainbow / Secondary Rainbow
+    authors:
+    - Rod Nave
+    venue: HyperPhysics, Georgia State University
+    year: s.d.
+    doi: null
+    url: https://hyperphysics.gsu.edu/hbase/atmos/rbowpri.html
+    accessed: '2026-12-08'
+  scijinks:
+    type: institutional_page
+    title: How Is a Rainbow Made?
+    authors:
+    - NOAA SciJinks
+    venue: NOAA
+    year: s.d.
+    doi: null
+    url: https://scijinks.gov/rainbow
+    accessed: '2026-12-08'
+  nws:
+    type: institutional_page
+    title: Rainbows
+    authors:
+    - NWS Flagstaff
+    venue: National Weather Service
+    year: s.d.
+    doi: null
+    url: https://www.weather.gov/fgz/Rainbow
+    accessed: '2026-12-08'
+  wmo:
+    type: institutional_page
+    title: Primary rainbow
+    authors:
+    - World Meteorological Organization
+    venue: International Cloud Atlas (OMM)
+    year: s.d.
+    doi: null
+    url: https://cloudatlas.wmo.int/en/primary-rainbow.html
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: Un arc-en-ciel complet est un cercle ; depuis le sol, on n'en voit qu'une partie.
+    sources:
+    - scijinks
+    - wmo
+    evidence: established
+    excerpt: 'NOAA : un arc-en-ciel complet est en fait un cercle entier.'
+    status: verified
+  C2:
+    text: L'arc principal se forme à environ 40° à 42° du point opposé au Soleil (point antisolaire).
+    sources:
+    - hyper
+    - nws
+    evidence: measurement
+    excerpt: 'HyperPhysics : entre environ 40° et 42° du point antisolaire.'
+    status: verified
+  C3:
+    text: Le sol cache le bas du cercle ; plus le Soleil est bas, plus on voit une grande partie du cercle.
+    sources:
+    - nws
+    evidence: established
+    excerpt: 'NWS : la Terre gêne ; plus le Soleil est bas, plus on voit du cercle.'
+    status: verified
+  C4:
+    text: Depuis un avion, on peut parfois voir un arc-en-ciel entièrement circulaire.
+    sources:
+    - scijinks
+    - wmo
+    evidence: established
+    excerpt: 'NOAA : depuis un avion, on peut voir un arc-en-ciel circulaire entier.'
+    status: verified
+  C5:
+    text: L'arc secondaire se trouve environ 10° plus loin que l'arc principal, avec les couleurs inversées.
+    sources:
+    - hyper
+    evidence: measurement
+    excerpt: 'HyperPhysics : environ 10° plus loin, couleurs inversées.'
+    status: verified
+  C6:
+    text: Dans chaque goutte, la lumière est déviée en entrant, réfléchie à l'intérieur, puis déviée à nouveau en sortant.
+    sources:
+    - nws
+    evidence: established
+    excerpt: 'NWS : la lumière est réfractée, réfléchie, puis réfractée de nouveau.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

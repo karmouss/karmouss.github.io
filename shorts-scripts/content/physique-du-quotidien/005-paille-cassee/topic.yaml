@@ -1,0 +1,43 @@
+id: 005-paille-cassee
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi une paille paraît-elle cassée dans un verre d'eau ?
+niche: physique-du-quotidien
+status: queued
+priority: 80
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: Illusion vue par tous.
+  retention:
+    score: 8
+    why: Question « qui plie vraiment ? ».
+  shareability:
+    score: 7
+    why: Expérience reproductible.
+  educational:
+    score: 8
+    why: Réfraction, indice optique.
+  originality:
+    score: 6
+    why: Classique, angle vitesse de la lumière.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 9
+    why: Rayon qui dévie.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Physique stable.
+hooks:
+- text: Cette paille n'est pas cassée. Et pourtant…
+  technique: revelation_visuelle
+  visual: paille brisée à la surface
+  claims:
+  - C4

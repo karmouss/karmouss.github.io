@@ -1,0 +1,85 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  os_up3_intro:
+    type: textbook
+    title: University Physics Volume 3 — Chapter 3 Interference (introduction)
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2016
+    doi: null
+    url: https://openstax.org/books/university-physics-volume-3/pages/3-introduction
+    accessed: '2026-12-08'
+  os_up3:
+    type: textbook
+    title: University Physics Volume 3 — 3.4 Interference in Thin Films
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2016
+    doi: null
+    url: https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films
+    accessed: '2026-12-08'
+  os_cp:
+    type: textbook
+    title: College Physics for AP Courses 2e — 27.7 Thin Film Interference
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2022
+    doi: null
+    url: https://openstax.org/books/college-physics-ap-courses-2e/pages/27-7-thin-film-interference
+    accessed: '2026-12-08'
+  explo:
+    type: institutional_page
+    title: Bubble colors
+    authors:
+    - Exploratorium
+    venue: Exploratorium
+    year: s.d.
+    doi: null
+    url: https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'Les couleurs d''une bulle ne viennent d''aucun pigment : elles résultent d''interférences de la lumière.'
+    sources:
+    - os_up3_intro
+    evidence: established
+    excerpt: 'OpenStax : couleurs non dues à une pigmentation mais à l''interférence de la lumière.'
+    status: verified
+  C2:
+    text: La lumière se réfléchit sur les 2 faces du film (extérieure et intérieure) et ces 2 reflets interfèrent.
+    sources:
+    - os_up3
+    - explo
+    evidence: established
+    excerpt: 'OpenStax 3.4 : lumière réfléchie par les faces supérieure et inférieure du film.'
+    status: verified
+  C3:
+    text: 'Selon l''épaisseur du film, certaines longueurs d''onde s''annulent et d''autres se renforcent : la couleur dépend
+      de l''épaisseur.'
+    sources:
+    - os_cp
+    - explo
+    evidence: established
+    excerpt: 'Exploratorium : une épaisseur donnée annule une couleur, on voit la complémentaire.'
+    status: verified
+  C4:
+    text: Un film mince est plus fin que quelques longueurs d'onde de lumière.
+    sources:
+    - os_cp
+    evidence: established
+    excerpt: 'OpenStax 27.7 : épaisseur inférieure à quelques fois la longueur d''onde.'
+    status: verified
+  C5:
+    text: Juste avant d'éclater, le film devient si fin qu'il paraît sombre, presque noir.
+    sources:
+    - os_cp
+    - explo
+    evidence: established
+    excerpt: 'OpenStax 27.7 : la bulle devient sombre là où elle se rompt.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

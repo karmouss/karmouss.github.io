@@ -1,0 +1,173 @@
+title_working: Pourquoi le ciel est-il bleu ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - bleu
+  scene:
+    type: title
+    kicker: POURQUOI ?
+    icon: sun
+    tint: cold
+  text: Le Soleil est blanc. Pourtant, le ciel est bleu.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: wave
+    kicker: LA LUMIÈRE BLANCHE
+    waves:
+    - wavelength: 120
+      color: violet
+      label: VIOLET
+    - wavelength: 175
+      color: green
+      label: VERT
+    - wavelength: 240
+      color: red
+      label: ROUGE
+  text: Sa lumière contient toutes les couleurs, du violet au rouge.
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: ET LE BLEU ?
+    icon: earth
+  text: Alors pourquoi le bleu envahit-il tout le ciel ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - toutes
+  scene:
+    type: scatter
+    kicker: L'AIR DIFFUSE LE BLEU
+    path: short
+    earth: true
+    label: LE BLEU PART DANS TOUS LES SENS
+  text: Parce que les molécules de l'air renvoient le bleu dans toutes les directions.
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: wave
+    kicker: ONDE COURTE = DIFFUSÉE
+    waves:
+    - wavelength: 130
+      color: blue
+      label: 'BLEU : ONDE COURTE'
+    - wavelength: 240
+      color: red
+      label: 'ROUGE : ONDE LONGUE'
+      at: bleu
+  text: Plus une onde est courte, plus elle est diffusée. Et le bleu a une onde courte.
+  claims:
+  - C2
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - '9'
+  scene:
+    type: number
+    kicker: PLUS DIFFUSÉ
+    prefix: ×
+    value: 9
+    caption: bleu (400 nm) contre rouge (700 nm)
+  text: 'Résultat : le bleu est environ 9 fois plus diffusé que le rouge.'
+  claims:
+  - C4
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: ET LE VIOLET ?
+    items:
+    - icon: sun
+      text: Le violet est le plus diffusé
+      color: violet
+    - icon: magnifier
+      text: mais nos yeux le perçoivent moins
+      at: yeux
+    - icon: earth
+      text: on voit donc un ciel bleu
+      at: bleu
+  text: Le violet l'est encore plus, mais nos yeux y sont moins sensibles. On voit bleu.
+  claims:
+  - C5
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: DANS L'ESPACE
+    icon: planet
+    label: UN CIEL NOIR
+    color: muted
+  text: Et sans air pour la diffuser, le ciel de l'espace est noir.
+  claims:
+  - C6
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: earth
+    big: Un Soleil blanc dans un ciel bleu
+  text: Un Soleil blanc… dans un ciel bleu.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

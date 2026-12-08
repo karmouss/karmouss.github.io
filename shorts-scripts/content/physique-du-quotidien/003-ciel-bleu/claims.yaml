@@ -1,0 +1,100 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  nasa_blue:
+    type: institutional_page
+    title: Why Is the Sky Blue?
+    authors:
+    - NASA Space Place
+    venue: NASA
+    year: s.d.
+    doi: null
+    url: https://spaceplace.nasa.gov/blue-sky/en/
+    accessed: '2026-12-08'
+  noaa_sky:
+    type: institutional_page
+    title: Why Is the Sky Blue?
+    authors:
+    - NOAA SciJinks
+    venue: NOAA / NESDIS
+    year: s.d.
+    doi: null
+    url: https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue
+    accessed: '2026-12-08'
+  britannica_rayleigh:
+    type: encyclopedia
+    title: Rayleigh scattering
+    authors:
+    - Encyclopaedia Britannica
+    venue: Encyclopaedia Britannica
+    year: s.d.
+    doi: null
+    url: https://www.britannica.com/science/Rayleigh-scattering
+    accessed: '2026-12-08'
+  nws_sky:
+    type: institutional_page
+    title: Why is the sky blue?
+    authors:
+    - NWS Flagstaff
+    venue: National Weather Service
+    year: s.d.
+    doi: null
+    url: https://www.weather.gov/fgz/SkyBlue
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: La lumière du Soleil paraît blanche mais contient toutes les couleurs, du violet au rouge.
+    sources:
+    - noaa_sky
+    evidence: established
+    excerpt: 'NOAA : les longueurs d''onde non diffusées restent mélangées et paraissent blanches.'
+    status: verified
+  C2:
+    text: Les molécules de l'air diffusent la lumière bleue dans toutes les directions, davantage que les autres couleurs,
+      car ses ondes sont plus courtes.
+    sources:
+    - nasa_blue
+    evidence: established
+    excerpt: 'NASA : le bleu est davantage diffusé car il voyage en ondes plus courtes.'
+    status: verified
+  C3:
+    text: La diffusion par les molécules varie comme l'inverse de la puissance quatrième de la longueur d'onde (diffusion
+      Rayleigh).
+    sources:
+    - britannica_rayleigh
+    evidence: established
+    excerpt: 'Britannica : varie inversement à la puissance quatre de la longueur d''onde.'
+    status: verified
+  C4:
+    text: 'Calcul : (700 / 400)⁴ ≈ 9,4 ; la lumière bleue de 400 nm est donc environ 9 fois plus diffusée que la rouge de
+      700 nm.'
+    sources:
+    - britannica_rayleigh
+    evidence: calculation
+    excerpt: ''
+    status: verified
+    check:
+      fn: power_ratio
+      args:
+        a: 700
+        b: 400
+        n: 4
+      expect: 9.38
+      tol: 0.02
+  C5:
+    text: Le violet est encore plus diffusé, mais une partie est absorbée en haute atmosphère et nos yeux sont moins sensibles
+      au violet qu'au bleu.
+    sources:
+    - noaa_sky
+    evidence: established
+    excerpt: 'NOAA : une partie du violet est absorbée ; nos yeux sont moins sensibles au violet.'
+    status: verified
+  C6:
+    text: L'espace paraît noir car il y a très peu de molécules pour diffuser la lumière.
+    sources:
+    - nws_sky
+    evidence: established
+    excerpt: 'NWS : l''espace est noir car il y a très peu de molécules pour diffuser la lumière.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

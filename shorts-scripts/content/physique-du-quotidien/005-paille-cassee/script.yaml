@@ -1,0 +1,151 @@
+title_working: Pourquoi une paille paraît-elle cassée dans un verre d'eau ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - pas
+  scene:
+    type: title
+    kicker: REGARDE BIEN
+    icon: straw_glass
+    marks: false
+  text: Cette paille n'est pas cassée. Et pourtant…
+  claims:
+  - C4
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: UNE ILLUSION
+    icon: straw_glass
+    label: BRISÉE À LA SURFACE
+    at: surface
+  text: 'Plonge-la dans l''eau : elle semble se briser pile à la surface.'
+  claims:
+  - C4
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: QUI PLIE ?
+    icon: bulb
+  text: 'Alors, qui plie vraiment : la paille, ou la lumière ?'
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - lumière
+  scene:
+    type: ray
+    kicker: LA LUMIÈRE DÉVIE
+    n1: 1.0
+    n2: 1.33
+    angle: 45
+    label: RÉFRACTION
+  text: La lumière. En passant de l'eau à l'air, elle change de direction.
+  claims:
+  - C1
+  - C4
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: VITESSE DE LA LUMIÈRE
+    left:
+      icon: bulb
+      label: vide
+      value: ≈ 300 000 km/s
+      color: accent
+    right:
+      icon: drop
+      label: eau
+      value: ≈ 225 000 km/s
+      color: cold
+  text: 'Car elle ne va pas à la même vitesse : l''eau la ralentit.'
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis:
+    - 1,33
+  scene:
+    type: number
+    kicker: INDICE DE L'EAU
+    value: 1.33
+    decimals: 2
+    from: 1.0
+    caption: la lumière y va 1,33 fois moins vite que dans le vide
+  text: Son indice, environ 1,33, fixe l'angle du virage à la surface.
+  claims:
+  - C2
+  - C5
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - ailleurs
+  scene:
+    type: ray
+    kicker: CE QUE TU VOIS
+    n1: 1.0
+    n2: 1.33
+    angle: 50
+    ghost: trajet supposé
+    at: ailleurs
+  text: 'Le bout immergé semble donc ailleurs : la paille paraît brisée.'
+  claims:
+  - C4
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: straw_glass
+    big: C'est la lumière qui plie
+  text: La paille n'est pas cassée. C'est la lumière qui plie.
+  claims:
+  - C1
+  - C4
+  sfx:
+  - at: 0.0
+    kind: impact

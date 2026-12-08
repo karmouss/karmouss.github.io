@@ -1,0 +1,43 @@
+id: 017-thermos
+channel: physique-du-quotidien
+language: fr
+question: Comment un thermos garde-t-il le café chaud ?
+niche: physique-du-quotidien
+status: queued
+priority: 73
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: Objet du quotidien.
+  retention:
+    score: 7
+    why: Trois mécanismes bloqués.
+  shareability:
+    score: 7
+    why: Utile.
+  educational:
+    score: 9
+    why: Conduction, convection, rayonnement.
+  originality:
+    score: 6
+    why: Angle « marche dans les deux sens ».
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Vide visualisé.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Ton thermos ne produit aucune chaleur. Il l'emprisonne.
+  technique: fait_contre_intuitif
+  visual: thermos
+  claims:
+  - C2

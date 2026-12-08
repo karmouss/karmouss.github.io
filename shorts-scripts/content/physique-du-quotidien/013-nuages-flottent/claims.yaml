@@ -1,0 +1,90 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  usgs_cloud:
+    type: institutional_page
+    title: How Much Does a Cloud Weigh?
+    authors:
+    - USGS Water Science School
+    venue: U.S. Geological Survey
+    year: s.d.
+    doi: null
+    url: https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh
+    accessed: '2026-12-08'
+  loc_cloud:
+    type: institutional_page
+    title: How much does a cloud weigh?
+    authors:
+    - Library of Congress — Everyday Mysteries
+    venue: Library of Congress
+    year: s.d.
+    doi: null
+    url: https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/how-much-does-a-cloud-weigh/
+    accessed: '2026-12-08'
+  earthdate:
+    type: institutional_page
+    title: Puffy Clouds Weigh In (EarthDate, épisode 332)
+    authors:
+    - Bureau of Economic Geology, University of Texas at Austin
+    venue: EarthDate
+    year: 2023
+    doi: null
+    url: https://www.earthdate.org/episodes/puffy-clouds-weigh-in
+    accessed: '2026-12-08'
+  britannica_cloud:
+    type: encyclopedia
+    title: How do clouds float? (vidéo)
+    authors:
+    - Encyclopaedia Britannica
+    venue: Encyclopaedia Britannica
+    year: s.d.
+    doi: null
+    url: https://www.britannica.com/video/240883/How-Much-Does-a-Cloud-Weigh
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'Calcul : un cumulus de 1 km × 1 km × 1 km contient environ 500 000 kg (500 tonnes) de gouttelettes d''eau.'
+    sources:
+    - usgs_cloud
+    - loc_cloud
+    evidence: calculation
+    excerpt: ''
+    status: verified
+    check:
+      fn: product
+      args:
+        a: 1000000000
+        b: 0.5
+      expect: 500000000
+      tol: 1
+  C2:
+    text: Un cumulus contient environ 0,5 g d'eau liquide par mètre cube.
+    sources:
+    - usgs_cloud
+    - loc_cloud
+    evidence: measurement
+    excerpt: 'USGS / Library of Congress : environ 0,5 gramme par mètre cube.'
+    status: verified
+  C3:
+    text: Les nuages flottent car l'air humide du nuage est moins dense que l'air sec.
+    sources:
+    - usgs_cloud
+    evidence: established
+    excerpt: 'USGS : l''air humide des nuages est moins dense que l''air sec.'
+    status: verified
+  C4:
+    text: Les cumulus se forment quand des courants ascendants chauds montent la vapeur d'eau jusqu'à ce qu'elle se condense.
+    sources:
+    - earthdate
+    evidence: established
+    excerpt: 'EarthDate : les courants ascendants chauds portent la vapeur jusqu''à condensation.'
+    status: verified
+  C5:
+    text: 'Chaque gouttelette est minuscule et très légère : elle ne retombe que très lentement.'
+    sources:
+    - britannica_cloud
+    evidence: established
+    excerpt: 'Britannica : chaque gouttelette pèse très peu ; le nuage redescend, mais très lentement.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

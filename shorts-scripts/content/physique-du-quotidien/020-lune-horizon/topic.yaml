@@ -1,0 +1,44 @@
+id: 020-lune-horizon
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi la Lune paraît-elle énorme à l'horizon ?
+niche: physique-du-quotidien
+status: queued
+priority: 82
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 9
+    why: Phénomène vécu, illusion surprenante.
+  retention:
+    score: 8
+    why: Énigme non résolue.
+  shareability:
+    score: 9
+    why: Test à faire soi-même.
+  educational:
+    score: 7
+    why: Perception.
+  originality:
+    score: 7
+    why: Angle téléobjectif.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Comparaison visuelle.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: La Lune géante à l'horizon ? Une illusion.
+  technique: revelation_visuelle
+  visual: pleine lune
+  claims:
+  - C1
+  - C3

@@ -1,0 +1,150 @@
+title_working: Pourquoi les pneus se dégonflent-ils quand il fait froid ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - froid
+  scene:
+    type: title
+    kicker: PRESSION BASSE ?
+    icon: tire
+    tint: cold
+  text: Ton pneu n'a pas crevé. Il a juste eu froid.
+  claims:
+  - C1
+  - C4
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: UN MATIN D'HIVER
+    icon: gauge
+    label: PRESSION EN BAISSE
+    color: hot
+  text: Un matin glacial, le voyant de pression s'allume, sans la moindre fuite.
+  claims:
+  - C4
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.3
+  scene:
+    type: title
+    kicker: OÙ EST L'AIR ?
+    icon: tire
+  text: Alors, où est passé l'air ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - Nulle
+  scene:
+    type: particles
+    kicker: TOUJOURS LÀ
+    boxes:
+    - mode: gas
+      n: 30
+      heat: 0.9
+      label: À 20 °C
+      color: warm
+    - mode: gas
+      n: 30
+      heat: 0.15
+      label: À 0 °C
+      color: cold
+  text: Nulle part. Il est toujours là… mais l'air froid pousse moins fort sur les parois.
+  claims:
+  - C4
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LOI DES GAZ
+    icon: thermometer
+    level: 0.3
+    color: cold
+    label: PRESSION ∝ TEMPÉRATURE (K)
+  text: À volume constant, la pression d'un gaz suit sa température absolue.
+  claims:
+  - C1
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - '7'
+  scene:
+    type: number
+    kicker: DE 20 °C À 0 °C
+    prefix: −
+    value: 7
+    unit: '%'
+    icon: tire
+    caption: de pression absolue
+  text: De 20 à 0 degré, la pression de l'air enfermé baisse d'environ 7 %.
+  claims:
+  - C2
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE BON RÉFLEXE
+    icon: gauge
+    label: VÉRIFIE TES PNEUS EN HIVER
+    color: green
+  text: 'Un pneu sous-gonflé tient moins bien la route : vérifie-le quand il fait froid.'
+  claims:
+  - C5
+  sfx: []
+- id: b08
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: tire
+    big: Pas crevé, juste froid
+  text: Pas crevé. Juste froid.
+  claims:
+  - C4
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

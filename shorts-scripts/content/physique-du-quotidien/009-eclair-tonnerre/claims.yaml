@@ -1,0 +1,86 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  nws_thunder:
+    type: institutional_page
+    title: 'Understanding Lightning: Thunder'
+    authors:
+    - NOAA National Weather Service
+    venue: National Weather Service
+    year: s.d.
+    doi: null
+    url: https://www.weather.gov/safety/lightning-science-thunder
+    accessed: '2026-12-08'
+  noaa_jet:
+    type: institutional_page
+    title: 'Learning Lesson: Determining Distance to a Thunderstorm'
+    authors:
+    - NOAA JetStream
+    venue: NOAA
+    year: s.d.
+    doi: null
+    url: https://www.noaa.gov/jetstream/learning-lesson-determining-distance-to-thunderstorm
+    accessed: '2026-12-08'
+  nws_ilm:
+    type: report
+    title: Lightning safety
+    authors:
+    - NWS Wilmington
+    venue: National Weather Service
+    year: s.d.
+    doi: null
+    url: https://www.weather.gov/media/ilm/Lightning_NWSILM.pdf
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'On voit l''éclair presque immédiatement : la lumière va beaucoup plus vite que le son.'
+    sources:
+    - nws_thunder
+    - nws_ilm
+    evidence: established
+    excerpt: 'NWS : on voit l''éclair immédiatement ; la lumière va plus vite que le son.'
+    status: verified
+  C2:
+    text: Le son du tonnerre parcourt environ 1 km toutes les 3 secondes (environ 1 200 km/h).
+    sources:
+    - noaa_jet
+    evidence: measurement
+    excerpt: 'NOAA : environ 1 200 km/h, soit un kilomètre toutes les 3 secondes.'
+    status: verified
+  C3:
+    text: 'Comptez les secondes entre l''éclair et le tonnerre, divisez par 3 : vous obtenez la distance en kilomètres.'
+    sources:
+    - noaa_jet
+    evidence: established
+    excerpt: 'NOAA : diviser par 3 pour obtenir des kilomètres.'
+    status: verified
+  C4:
+    text: 'Calcul : 15 secondes ÷ 3 = 5 km.'
+    sources:
+    - noaa_jet
+    evidence: calculation
+    excerpt: ''
+    status: verified
+    check:
+      fn: ratio
+      args:
+        a: 15
+        b: 3
+      expect: 5
+      tol: 0.001
+  C5:
+    text: La foudre peut frapper à 10 à 12 miles (environ 16 à 19 km) de l'orage.
+    sources:
+    - nws_ilm
+    evidence: measurement
+    excerpt: 'NWS : la foudre peut se déplacer de 10 à 12 miles depuis l''orage.'
+    status: verified
+  C6:
+    text: Le tonnerre est le son produit par l'éclair ; il part de l'éclair au même instant.
+    sources:
+    - nws_thunder
+    evidence: established
+    excerpt: 'NWS : le son du tonnerre se propage depuis l''éclair.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

@@ -1,0 +1,80 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  os_chem:
+    type: textbook
+    title: 'Chemistry 2e — 9.2 Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law'
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2019
+    doi: null
+    url: https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+    accessed: '2026-12-08'
+  aaa:
+    type: institutional_page
+    title: How Temperature Changes Affect Your Tire Pressure
+    authors:
+    - AAA Club Alliance
+    venue: AAA
+    year: s.d.
+    doi: null
+    url: https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure
+    accessed: '2026-12-08'
+  tirerack:
+    type: institutional_page
+    title: Tire Pressure and Temperature
+    authors:
+    - Tire Rack
+    venue: Tire Rack
+    year: s.d.
+    doi: null
+    url: https://www.tirerack.com/winter/tech/techpage.jsp?techid=73
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'À volume constant, la pression d''un gaz est proportionnelle à sa température absolue (en kelvins) : loi d''Amontons
+      / Gay-Lussac.'
+    sources:
+    - os_chem
+    evidence: established
+    excerpt: 'OpenStax 9.2 : à volume constant, P et T (kelvin) sont proportionnelles.'
+    status: verified
+  C2:
+    text: 'Calcul : de 20 °C (293 K) à 0 °C (273 K), la pression absolue de l''air enfermé baisse d''environ 7 %.'
+    sources:
+    - os_chem
+    evidence: calculation
+    excerpt: ''
+    status: verified
+    check:
+      fn: percent_change
+      args:
+        a: 293.15
+        b: 273.15
+      expect: -6.82
+      tol: 0.05
+  C3:
+    text: 'Règle pratique : la pression d''un pneu baisse d''environ 1 psi (≈ 2 %) pour chaque baisse de 10 °F (≈ 5,6 °C).'
+    sources:
+    - aaa
+    - tirerack
+    evidence: measurement
+    excerpt: 'AAA : environ 1 PSI par baisse de 10 °F ; Tire Rack : environ 2 %.'
+    status: verified
+  C4:
+    text: Par temps froid, l'air dans le pneu se contracte et sa pression baisse, sans qu'il y ait de fuite.
+    sources:
+    - aaa
+    evidence: established
+    excerpt: 'AAA : par temps froid, l''air des pneus se contracte, la pression baisse.'
+    status: verified
+  C5:
+    text: Un pneu sous-gonflé dégrade la tenue de route, l'adhérence et la durée de vie du pneu.
+    sources:
+    - tirerack
+    evidence: established
+    excerpt: 'Tire Rack : une perte de 5 psi suffit à dégrader tenue, adhérence et durabilité.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

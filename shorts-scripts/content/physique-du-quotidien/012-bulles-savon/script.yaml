@@ -1,0 +1,166 @@
+title_working: D'où viennent les couleurs des bulles de savon ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - aucune
+  scene:
+    type: title
+    kicker: AUCUNE COULEUR ?
+    icon: bubble
+    tint: neutral
+    color: violet
+  text: Une bulle de savon n'a aucune couleur. Et pourtant…
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: TRANSPARENTE
+    icon: bubble
+    label: AUCUN PIGMENT
+    color: violet
+  text: 'Son film est transparent : ni pigment, ni teinture.'
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: D'OÙ VIENNENT-ELLES ?
+    icon: rainbow
+  text: Alors d'où viennent ces couleurs qui tourbillonnent ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - deux
+  scene:
+    type: wave
+    kicker: DEUX REFLETS
+    waves:
+    - wavelength: 190
+      color: cold
+      label: REFLET EXTÉRIEUR
+    - wavelength: 190
+      color: violet
+      label: REFLET INTÉRIEUR
+      at: intérieure
+  text: 'La lumière s''y reflète deux fois : sur la face extérieure du film, et sur sa face intérieure.'
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: wave
+    kicker: ILS SE SUPERPOSENT
+    waves:
+    - wavelength: 200
+      color: green
+      label: 'EN PHASE : RENFORCÉE'
+      amp: 80
+    - wavelength: 200
+      color: muted
+      label: 'DÉCALÉE : ANNULÉE'
+      amp: 10
+      at: annulent
+  text: 'Ces reflets se superposent : certaines couleurs s''annulent, d''autres se renforcent.'
+  claims:
+  - C3
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: L'ÉPAISSEUR DÉCIDE
+    icon: bubble
+    label: ÉPAISSEUR = COULEUR
+    color: green
+  text: Et tout dépend de l'épaisseur du film, plus fine que quelques ondes de lumière.
+  claims:
+  - C3
+  - C4
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: UNE ÉPAISSEUR, UNE COULEUR
+    icon: rainbow
+    label: LA BULLE S'IRISE
+  text: 'Chaque épaisseur donne sa couleur : voilà pourquoi la bulle s''irise.'
+  claims:
+  - C3
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: AVANT D'ÉCLATER
+    icon: bubble
+    label: 'TROP FIN : NOIR'
+    color: muted
+  text: Et juste avant d'éclater, le film devient si fin… qu'il paraît noir.
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: bubble
+    big: Aucune couleur, juste de la lumière
+    color: violet
+  text: Aucune couleur. Juste de la lumière.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

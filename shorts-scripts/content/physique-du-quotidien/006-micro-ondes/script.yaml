@@ -1,0 +1,156 @@
+title_working: Comment un four à micro-ondes chauffe-t-il les aliments ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - secoue
+  scene:
+    type: title
+    kicker: VRAIMENT ?
+    icon: microwave
+    tint: warm
+  text: Ton micro-ondes ne chauffe pas l'air. Il secoue l'eau.
+  claims:
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE MAGNÉTRON
+    icon: microwave
+    label: LES ONDES REBONDISSENT
+    at: rebondissent
+  text: Son magnétron envoie des ondes qui rebondissent sur les parois en métal.
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: UNE ONDE INVISIBLE
+    icon: cup
+  text: Mais comment une onde invisible peut-elle chauffer ton plat ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - vibrer
+  scene:
+    type: icon
+    kicker: 2450 MHZ
+    icon: molecule
+    fx: pulse
+    label: LES MOLÉCULES D'EAU VIBRENT
+    at: vibrer
+  text: Réglées vers 2450 mégahertz, ces ondes font vibrer les molécules d'eau.
+  claims:
+  - C2
+  - C3
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: particles
+    kicker: AGITATION = CHALEUR
+    mode: liquid
+    heat: 1.0
+    color: warm
+    n: 34
+    label: ÇA CHAUFFE
+  text: Ces vibrations frottent, et ce frottement devient de la chaleur.
+  claims:
+  - C2
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: number
+    kicker: PROFONDEUR ATTEINTE
+    prefix: '≈ '
+    value: 4
+    unit: cm
+    caption: au plus ; le cœur chauffe ensuite par conduction
+    icon: microwave
+  text: Mais les ondes ne pénètrent que de 2,5 à 4 centimètres. Le cœur cuit ensuite par conduction.
+  claims:
+  - C4
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE TEMPS DE REPOS
+    icon: stopwatch
+    label: LA CUISSON CONTINUE
+  text: 'D''où le temps de repos : la cuisson continue pendant ces minutes.'
+  claims:
+  - C5
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: IDÉE REÇUE
+    icon: microwave
+    label: RAYONNEMENT NON IONISANT
+    color: green
+  text: 'Et non : ces ondes ne rendent pas tes aliments radioactifs.'
+  claims:
+  - C6
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: molecule
+    big: Il secoue l'eau
+  text: Il ne chauffe pas l'air. Il secoue l'eau.
+  claims:
+  - C2
+  sfx:
+  - at: 0.0
+    kind: impact

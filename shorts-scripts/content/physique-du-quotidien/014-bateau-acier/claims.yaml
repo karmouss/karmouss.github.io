@@ -1,0 +1,78 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  os_up1:
+    type: textbook
+    title: University Physics Volume 1 — 14.4 Archimedes' Principle and Buoyancy
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2016
+    doi: null
+    url: https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy
+    accessed: '2026-12-08'
+  os_cp:
+    type: textbook
+    title: 'College Physics — 11.7 Archimedes'' Principle (exemple : acier en bloc et en coque)'
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2012
+    doi: null
+    url: https://openstax.org/books/college-physics/pages/11-7-archimedes-principle
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: La poussée d'Archimède est égale au poids du fluide déplacé.
+    sources:
+    - os_up1
+    - os_cp
+    evidence: established
+    excerpt: 'OpenStax : la poussée égale le poids du fluide déplacé.'
+    status: verified
+  C2:
+    text: 'La masse volumique de l''acier est d''environ 7 800 kg/m³, celle de l''eau de 1 000 kg/m³ : près de 8 fois moins.'
+    sources:
+    - os_cp
+    evidence: measurement
+    excerpt: 'OpenStax 11.7 (exemple) : densité de l''acier 7,8 × 10³ kg/m³.'
+    status: verified
+  C3:
+    text: 'Calcul : 10 000 tonnes d''acier en bloc, immergées, ne déplacent qu''environ 1 280 m³ d''eau ; la poussée est bien
+      inférieure au poids : le bloc coule.'
+    sources:
+    - os_cp
+    evidence: calculation
+    excerpt: ''
+    status: verified
+    check:
+      fn: ratio
+      args:
+        a: 10000000
+        b: 7800
+      expect: 1282
+      tol: 3
+  C4:
+    text: 'Calcul : la même masse d''acier en forme de coque pouvant déplacer 100 000 m³ d''eau reçoit jusqu''à 10 fois son
+      poids en poussée et peut porter environ 9 fois son propre poids.'
+    sources:
+    - os_cp
+    evidence: calculation
+    excerpt: ''
+    status: verified
+    check:
+      fn: ratio
+      args:
+        a: 100000000
+        b: 10000000
+      expect: 10
+      tol: 0.001
+  C5:
+    text: Un objet flotte si sa masse volumique moyenne (acier + air de la coque) est inférieure à celle du liquide.
+    sources:
+    - os_cp
+    evidence: established
+    excerpt: 'OpenStax 11.7 : la densité moyenne détermine si l''objet flotte.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

@@ -1,0 +1,70 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  os_up3:
+    type: textbook
+    title: University Physics Volume 3 — 1.3 Refraction
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2016
+    doi: null
+    url: https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction
+    accessed: '2026-12-08'
+  os_cp2:
+    type: textbook
+    title: College Physics 2e — 25.3 The Law of Refraction
+    authors:
+    - OpenStax (Rice University)
+    venue: OpenStax
+    year: 2022
+    doi: null
+    url: https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'La lumière change de direction en passant d''un milieu à un autre : c''est la réfraction.'
+    sources:
+    - os_cp2
+    evidence: established
+    excerpt: 'OpenStax 25.3 : le changement de direction d''un rayon lumineux est appelé réfraction.'
+    status: verified
+  C2:
+    text: L'indice de réfraction n = c / v ; pour l'eau, n ≈ 1,33 (1,333 pour l'eau douce à 20 °C).
+    sources:
+    - os_up3
+    - os_cp2
+    evidence: measurement
+    excerpt: 'OpenStax 1.3 : 1,33 est l''indice de réfraction de l''eau.'
+    status: verified
+  C3:
+    text: 'Calcul : la lumière va environ 300 000 km/s dans le vide et environ 225 000 km/s dans l''eau (300 000 / 1,33).'
+    sources:
+    - os_cp2
+    evidence: calculation
+    excerpt: ''
+    status: verified
+    check:
+      fn: ratio
+      args:
+        a: 300000
+        b: 1.33
+      expect: 225564
+      tol: 600
+  C4:
+    text: 'En sortant de l''eau, la lumière change de direction : un objet immergé semble se trouver ailleurs (comme un poisson
+      vu à deux endroits).'
+    sources:
+    - os_cp2
+    evidence: established
+    excerpt: 'OpenStax 25.3 : le même poisson semble à deux endroits car la lumière change de direction en sortant.'
+    status: verified
+  C5:
+    text: 'Loi de Snell : n₁ sin θ₁ = n₂ sin θ₂ ; un rayon à 30° dans l''air passe à environ 22° dans l''eau.'
+    sources:
+    - os_up3
+    evidence: established
+    excerpt: 'OpenStax 1.3, exemple 1.2 : sin 30° / sin 22° = 1,33.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

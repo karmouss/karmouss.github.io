@@ -1,0 +1,81 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  fda:
+    type: institutional_page
+    title: Microwave Ovens
+    authors:
+    - U.S. Food and Drug Administration
+    venue: FDA
+    year: s.d.
+    doi: null
+    url: https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens
+    accessed: '2026-12-08'
+  usda:
+    type: institutional_page
+    title: Microwave Ovens and Food Safety
+    authors:
+    - USDA Food Safety and Inspection Service
+    venue: USDA FSIS
+    year: s.d.
+    doi: null
+    url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/microwave-ovens-and-food-safety
+    accessed: '2026-12-08'
+  epa:
+    type: institutional_page
+    title: Non-Ionizing Radiation Used in Microwave Ovens
+    authors:
+    - U.S. EPA RadTown
+    venue: EPA
+    year: s.d.
+    doi: null
+    url: https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: Un magnétron produit les micro-ondes, qui se réfléchissent sur les parois métalliques du four et sont absorbées
+      par les aliments.
+    sources:
+    - fda
+    evidence: established
+    excerpt: 'FDA : un magnétron produit les micro-ondes, réfléchies par l''intérieur métallique.'
+    status: verified
+  C2:
+    text: Les micro-ondes font vibrer les molécules d'eau des aliments ; cette vibration produit, par frottement, la chaleur
+      qui cuit.
+    sources:
+    - fda
+    evidence: established
+    excerpt: 'FDA : vibration des molécules d''eau, frottement entre molécules, chaleur.'
+    status: verified
+  C3:
+    text: Le magnétron émet à environ 2450 MHz, fréquence bien absorbée par l'eau, les graisses et les sucres.
+    sources:
+    - usda
+    evidence: measurement
+    excerpt: 'USDA FSIS : environ 2450 mégahertz.'
+    status: verified
+  C4:
+    text: Les micro-ondes pénètrent d'environ 1 à 1,5 pouce (≈ 2,5 à 4 cm) ; au-delà, le centre chauffe par conduction.
+    sources:
+    - usda
+    evidence: measurement
+    excerpt: 'USDA FSIS : pénétration de 1 à 1½ pouce ; le centre cuit par conduction.'
+    status: verified
+  C5:
+    text: La cuisson se poursuit pendant le temps de repos.
+    sources:
+    - usda
+    evidence: established
+    excerpt: 'USDA FSIS : la cuisson continue pendant le temps de repos.'
+    status: verified
+  C6:
+    text: 'Les micro-ondes sont un rayonnement non ionisant : elles ne rendent pas les aliments radioactifs.'
+    sources:
+    - epa
+    - fda
+    evidence: established
+    excerpt: 'EPA : le rayonnement non ionisant ne rend pas les aliments radioactifs.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

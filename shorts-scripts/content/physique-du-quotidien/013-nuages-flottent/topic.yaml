@@ -1,0 +1,43 @@
+id: 013-nuages-flottent
+channel: physique-du-quotidien
+language: fr
+question: Comment un nuage de 500 tonnes peut-il flotter ?
+niche: physique-du-quotidien
+status: queued
+priority: 86
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 10
+    why: Chiffre choc.
+  retention:
+    score: 8
+    why: Explication en 3 raisons.
+  shareability:
+    score: 9
+    why: Très partageable.
+  educational:
+    score: 8
+    why: Densité, gouttelettes.
+  originality:
+    score: 7
+    why: Angle calcul USGS.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Gouttelettes, flèches.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Un simple nuage pèse environ 500 tonnes.
+  technique: changement_echelle
+  visual: cumulus
+  claims:
+  - C1

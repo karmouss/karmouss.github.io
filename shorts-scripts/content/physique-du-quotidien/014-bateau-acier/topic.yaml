@@ -1,0 +1,43 @@
+id: 014-bateau-acier
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi un bateau en acier flotte-t-il alors qu'un bloc d'acier coule ?
+niche: physique-du-quotidien
+status: queued
+priority: 81
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 9
+    why: Paradoxe visuel.
+  retention:
+    score: 8
+    why: Chiffres frappants.
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 9
+    why: Archimède appliqué.
+  originality:
+    score: 7
+    why: Angle calcul OpenStax.
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 9
+    why: Bloc vs coque.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Un bloc d'acier coule. Un paquebot en acier flotte.
+  technique: paradoxe
+  visual: bloc vs coque
+  claims:
+  - C5

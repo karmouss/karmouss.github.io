@@ -1,0 +1,170 @@
+title_working: Comment le sel fait-il fondre la glace ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - fond
+  scene:
+    type: title
+    kicker: SANS CHALEUR ?
+    icon: salt
+    tint: cold
+  text: Le sel ne chauffe pas la glace. Pourtant, elle fond.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: SOUS ZÉRO
+    left:
+      icon: ice_cube
+      label: eau pure
+      value: gèle à 0 °C
+      color: cold
+    right:
+      icon: salt
+      label: eau salée
+      value: gèle plus bas
+      color: accent
+  text: Sur la route, il fait moins de zéro… et la glace disparaît quand même.
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: LE MYSTÈRE
+    icon: snowflake
+  text: Alors, comment faire fondre sans chauffer ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: steps
+    kicker: LA SAUMURE
+    items:
+    - icon: salt
+      text: Le sel tombe sur la glace
+    - icon: drop
+      text: il se dissout dans un film d'eau
+      at: dissout
+    - icon: snowflake
+      text: il forme une saumure
+      at: saumure
+  text: Le sel se dissout dans un mince film d'eau et forme une saumure.
+  claims:
+  - C6
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: particles
+    kicker: LES IONS GÊNENT
+    mode: liquid
+    color: cold
+    n: 34
+    heat: 0.4
+    label: PAS DE CRISTAL
+  text: Ses ions gênent les molécules d'eau qui veulent s'empiler en cristal.
+  claims:
+  - C2
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: POINT DE CONGÉLATION
+    icon: thermometer
+    level: 0.2
+    color: cold
+    label: PLUS BAS QUE 0 °C
+  text: 'Résultat : l''eau salée ne gèle plus à 0 degré, mais plus bas.'
+  claims:
+  - C1
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - '21'
+  scene:
+    type: number
+    kicker: LIMITE DU SEL
+    from: 0
+    value: -21
+    unit: °C
+    color: cold
+    caption: saumure saturée (23 % de sel)
+  text: Jusqu'à moins 21 degrés pour une saumure saturée. Plus froid, le sel ne sert plus à rien.
+  claims:
+  - C3
+  - C4
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: EN PRATIQUE
+    icon: salt
+    label: TRÈS LENT DÈS −9 °C
+  text: En pratique, il devient très lent dès moins 9 degrés.
+  claims:
+  - C5
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: salt
+    big: Pas de chaleur, et pourtant elle fond
+  text: Pas de chaleur. Et pourtant, la glace fond.
+  claims:
+  - C1
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

@@ -1,0 +1,47 @@
+id: 002-glacons-flottent
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi les glaçons flottent-ils sur l'eau ?
+niche: physique-du-quotidien
+status: queued
+priority: 85
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 9
+    why: Paradoxe vécu chaque jour (verre, glaçon).
+  retention:
+    score: 8
+    why: Révélation moléculaire puis iceberg.
+  shareability:
+    score: 7
+    why: Fait iceberg facile à répéter.
+  educational:
+    score: 9
+    why: Densité, liaisons, Archimède.
+  originality:
+    score: 6
+    why: Sujet classique, angle visuel moléculaire.
+  audience_fit:
+    score: 9
+    why: Tout public.
+  visual_feasibility:
+    score: 9
+    why: Réseau de molécules + chiffres simples.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Physique stable.
+hooks:
+- text: Un glaçon, c'est de l'eau… qui flotte sur l'eau.
+  technique: paradoxe
+  visual: glaçon qui surgit
+  claims:
+  - C1
+- text: Presque tous les solides coulent. Pas la glace.
+  technique: fait_contre_intuitif
+  claims:
+  - C6

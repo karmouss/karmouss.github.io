@@ -1,0 +1,43 @@
+id: 010-trainees-avion
+channel: physique-du-quotidien
+language: fr
+question: Pourquoi les avions laissent-ils des traînées blanches ?
+niche: physique-du-quotidien
+status: queued
+priority: 76
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne) — lot 1
+virality:
+  curiosity:
+    score: 8
+    why: Vu par tous, souvent mal compris.
+  retention:
+    score: 7
+    why: Comparaison avec le souffle.
+  shareability:
+    score: 8
+    why: Démystifie une idée reçue.
+  educational:
+    score: 8
+    why: Condensation, congélation.
+  originality:
+    score: 6
+    why: Angle air sec/humide.
+  audience_fit:
+    score: 9
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Étapes claires.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 9
+    why: Stable.
+hooks:
+- text: Ces traînées d'avion sont des nuages… de glace.
+  technique: fait_contre_intuitif
+  visual: avion
+  claims:
+  - C1

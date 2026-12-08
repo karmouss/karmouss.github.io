@@ -1,0 +1,163 @@
+title_working: Pourquoi la Lune paraît-elle énorme à l'horizon ?
+beats:
+- id: b01
+  role: hook
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - illusion
+  scene:
+    type: title
+    kicker: GÉANTE ?
+    icon: moon
+    tint: warm
+  text: La Lune géante à l'horizon ? Une illusion.
+  claims:
+  - C1
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  - at: 0.0
+    kind: whoosh
+- id: b02
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: compare
+    kicker: MÊME LARGEUR
+    vs_text: '='
+    left:
+      icon: moon
+      label: à l'horizon
+      value: même taille
+      color: warm
+    right:
+      icon: moon
+      label: en haut
+      value: même taille
+      color: accent
+  text: 'Photographie-la en bas, puis en haut du ciel : même largeur.'
+  claims:
+  - C1
+  sfx: []
+- id: b03
+  role: setup
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+    pause_after: 0.25
+  scene:
+    type: title
+    kicker: POURQUOI ÉNORME ?
+    icon: moon
+  text: Alors pourquoi la voit-on énorme au ras des toits ?
+  claims: []
+  sfx:
+  - at: 0.0
+    kind: riser
+- id: b04
+  role: reveal
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis:
+    - 0,5
+  scene:
+    type: number
+    kicker: TAILLE APPARENTE
+    value: 0.5
+    decimals: 1
+    unit: °
+    icon: moon
+    caption: à l'horizon comme au zénith
+  text: Dans tous les cas, elle mesure environ 0,5 degré dans ton champ de vision.
+  claims:
+  - C2
+  sfx: []
+- id: b05
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: TON CERVEAU
+    icon: moon
+    label: ILLUSION DE PONZO ?
+    color: warm
+  text: C'est ton cerveau qui la grossit, sans doute trompé par les arbres et les immeubles.
+  claims:
+  - C3
+  - C4
+  sfx: []
+- id: b06
+  role: explain
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: UNE ÉNIGME
+    icon: magnifier
+    label: PAS ENCORE RÉSOLUE
+  text: Et même les scientifiques ne l'expliquent pas encore entièrement.
+  claims:
+  - C3
+  sfx: []
+- id: b07
+  role: payoff
+  delivery:
+    energy: 3
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: LE TEST
+    icon: ruler
+    label: TAILLE D'UN ONGLE, BRAS TENDU
+  text: 'Le test : tends le bras. La Lune fait à peu près la taille d''un ongle.'
+  claims:
+  - C5
+  sfx: []
+- id: b08
+  role: twist
+  delivery:
+    energy: 2
+    pace: 1.0
+    emphasis: []
+  scene:
+    type: icon
+    kicker: ET LES PHOTOS ?
+    icon: magnifier
+    label: C'EST LE ZOOM
+  text: Et ces photos de Lune géante ? Elles sont prises au téléobjectif.
+  claims:
+  - C6
+  sfx: []
+- id: b09
+  role: loop
+  delivery:
+    energy: 2
+    pace: 0.9
+    emphasis: []
+  scene:
+    type: outro
+    icon: moon
+    big: Pas plus grosse, juste une illusion
+    color: warm
+  text: Pas plus grosse. Juste une illusion.
+  claims:
+  - C1
+  - C3
+  sfx:
+  - at: 0.0
+    kind: impact
+  subtitles: false

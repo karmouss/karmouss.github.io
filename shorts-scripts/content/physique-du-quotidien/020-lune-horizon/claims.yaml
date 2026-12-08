@@ -1,0 +1,80 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  nasa:
+    type: institutional_page
+    title: 'The Moon Illusion: Why Does the Moon Look So Big Sometimes?'
+    authors:
+    - NASA Science
+    venue: NASA
+    year: s.d.
+    doi: null
+    url: https://science.nasa.gov/earth/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/
+    accessed: '2026-12-08'
+  nasa_photo:
+    type: institutional_page
+    title: Photographing the Moon Illusion
+    authors:
+    - NASA Science
+    venue: NASA
+    year: 2025
+    doi: null
+    url: https://science.nasa.gov/resource/photographing-the-moon-illusion
+    accessed: '2026-12-08'
+  wolfe:
+    type: textbook
+    title: Essay 6.3 The Moon Illusion (Sensation & Perception, 4e)
+    authors:
+    - Jeremy M. Wolfe et al.
+    venue: Oxford University Press / Sinauer
+    year: s.d.
+    doi: null
+    url: https://learninglink.oup.com/public/files/cdn/wolfe4e/essay06.03.html
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: 'La Lune près de l''horizon a la même largeur que haut dans le ciel : les photographies le prouvent.'
+    sources:
+    - nasa
+    - nasa_photo
+    evidence: established
+    excerpt: 'NASA : les photos prouvent que la Lune a la même largeur près de l''horizon et haut dans le ciel.'
+    status: verified
+  C2:
+    text: Sa taille apparente est d'environ 0,52°, soit environ 0,5°, à l'horizon comme au zénith.
+    sources:
+    - wolfe
+    evidence: measurement
+    excerpt: 'Wolfe : la Lune mesure le même angle visuel (0,52°) au zénith et à l''horizon.'
+    status: verified
+  C3:
+    text: C'est une illusion liée à la façon dont le cerveau traite l'image ; il n'existe pas encore d'explication pleinement
+      satisfaisante.
+    sources:
+    - nasa
+    evidence: established
+    excerpt: 'NASA : illusion ancrée dans le traitement visuel ; pas d''explication pleinement satisfaisante.'
+    status: verified
+  C4:
+    text: Les arbres et bâtiments au premier plan pourraient tromper le cerveau (illusion de Ponzo).
+    sources:
+    - nasa
+    evidence: established
+    excerpt: 'NASA : arbres, montagnes et bâtiments pourraient tromper le cerveau (illusion de Ponzo).'
+    status: verified
+  C5:
+    text: 'Test : bras tendu, l''ongle de l''index couvre à peu près la Lune.'
+    sources:
+    - nasa
+    evidence: established
+    excerpt: 'NASA : ongle de l''index tendu et Lune ont à peu près la même taille.'
+    status: verified
+  C6:
+    text: Les photos de Lune géante sont prises en zoomant (téléobjectif) sur des objets lointains au sol.
+    sources:
+    - nasa
+    evidence: established
+    excerpt: 'NASA : ces images sont obtenues en zoomant sur des objets lointains.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)

@@ -1,0 +1,74 @@
+verified_by: Claude (lecture des sources via recherche web le 2026-12-08) — relecture humaine recommandée
+verified_on: '2026-12-08'
+sources:
+  noaa:
+    type: institutional_page
+    title: Why does the ocean appear blue?
+    authors:
+    - NOAA Ocean Service
+    venue: NOAA
+    year: 2023
+    doi: null
+    url: https://oceanservice.noaa.gov/facts/oceanblue.html
+    accessed: '2026-12-08'
+  whoi:
+    type: institutional_page
+    title: Why is the ocean blue?
+    authors:
+    - Woods Hole Oceanographic Institution
+    venue: WHOI
+    year: s.d.
+    doi: null
+    url: https://www.whoi.edu/ocean-learning-hub/ocean-facts/why-is-the-ocean-blue/
+    accessed: '2026-12-08'
+  livesci:
+    type: article
+    title: Why Is the Ocean Blue?
+    authors:
+    - Live Science
+    venue: Live Science
+    year: s.d.
+    doi: null
+    url: https://www.livescience.com/44205-why-is-the-ocean-blue.html
+    accessed: '2026-12-08'
+claims:
+  C1:
+    text: L'océan est bleu car l'eau absorbe les couleurs de la partie rouge du spectre ; comme un filtre, elle laisse le
+      bleu.
+    sources:
+    - noaa
+    evidence: established
+    excerpt: 'NOAA : l''eau absorbe les couleurs rouges du spectre et laisse le bleu.'
+    status: verified
+  C2:
+    text: 'L''océan reflète bien le ciel en surface, mais ce n''est pas la cause principale de sa couleur : le bleu persiste
+      sous l''eau.'
+    sources:
+    - whoi
+    evidence: established
+    excerpt: 'WHOI : il reflète le ciel en surface ; le bleu vient de l''eau elle-même.'
+    status: verified
+  C3:
+    text: 'Les grandes longueurs d''onde sont absorbées en premier : à quelques mètres de profondeur, le rouge et l''orange
+      ont presque disparu.'
+    sources:
+    - whoi
+    evidence: established
+    excerpt: 'WHOI : à quelques mètres, la plupart du rouge et de l''orange ont disparu.'
+    status: verified
+  C4:
+    text: 'Dans un verre, il y a trop peu d''eau pour que l''absorption se voie : l''eau paraît transparente.'
+    sources:
+    - livesci
+    evidence: established
+    excerpt: 'Live Science (d''après NOAA) : un verre d''eau paraît clair, trop peu de molécules pour absorber.'
+    status: verified
+  C5:
+    text: Presque aucune lumière ne descend sous environ 200 m (656 pieds).
+    sources:
+    - noaa
+    evidence: measurement
+    excerpt: 'NOAA : presque aucune lumière ne pénètre au-delà de 656 pieds.'
+    status: verified
+disclosures:
+- Animation schématique (illustration, pas à l'échelle)
