@@ -119,7 +119,7 @@ beats:
     - wavelength: 240
       color: red
       label: ROUGE
-  text: Les gouttes d'un nuage, bien plus grosses, renvoient toutes les couleurs à la fois.
+  text: Les gouttes d'un nuage, bien plus grosses, renvoient toutes les couleurs.
   claims:
   - C2
   - C3
@@ -152,7 +152,7 @@ beats:
     icon: storm
     label: TROP ÉPAIS
     color: muted
-  text: 'Plus un nuage s''épaissit, moins la lumière le traverse : son dessous devient gris.'
+  text: 'Plus un nuage est épais, moins la lumière passe : son dessous paraît gris.'
   claims:
   - C5
   sfx: []

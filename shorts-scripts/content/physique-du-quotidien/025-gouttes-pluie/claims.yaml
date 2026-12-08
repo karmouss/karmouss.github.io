@@ -53,5 +53,14 @@ claims:
     evidence: established
     excerpt: 'USGS : les plus grosses ont plutôt la forme d''un pain à hamburger.'
     status: verified
+  C5:
+    text: Au-delà d'environ 4 mm, la goutte se déforme trop et se brise en gouttes plus petites.
+    sources:
+    - usgs
+    - gpm
+    evidence: measurement
+    excerpt: 'USGS : au-delà d''un rayon d''environ 4 mm, la goutte se brise ; NASA : vers 4 mm ou plus, elle finit par se
+      briser.'
+    status: verified
 disclosures:
 - Animation schématique (illustration, pas à l'échelle)

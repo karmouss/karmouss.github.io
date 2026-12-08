@@ -6,13 +6,13 @@ beats:
     energy: 3
     pace: 1.0
     emphasis:
-    - jamais
+    - pas
   scene:
     type: title
     kicker: ÉCOUTE BIEN
     icon: speaker
     tint: neutral
-  text: Cette sirène ne change jamais de son. Pourtant, tu l'entends changer.
+  text: Cette sirène ne change pas de son. Pourtant, tu l'entends changer.
   claims:
   - C1
   - C2

@@ -12,7 +12,7 @@ beats:
     kicker: ELLE TOURNE ?
     icon: moon
     tint: neutral
-  text: La Lune tourne sur elle-même. Pourtant, on voit toujours la même face.
+  text: La Lune tourne sur elle-même, mais montre toujours la même face.
   claims:
   - C1
   - C2
@@ -32,7 +32,7 @@ beats:
     kicker: TOUJOURS PAREILLE
     icon: moon
     label: MÊMES CRATÈRES
-  text: Ses cratères et ses grandes taches sombres ne changent jamais de place.
+  text: Ses cratères et ses taches sombres ne bougent jamais.
   claims:
   - C2
   sfx: []
@@ -58,7 +58,7 @@ beats:
     energy: 3
     pace: 1.0
     emphasis:
-    - Exactement
+    - Pile
   scene:
     type: compare
     kicker: MÊME DURÉE
@@ -73,7 +73,7 @@ beats:
       label: un tour de la Terre
       value: 27,3 jours
       color: cold
-  text: Elle fait un tour sur elle-même en 27,3 jours. Exactement le temps d'un tour de la Terre.
+  text: 'Un tour sur elle-même : 27,3 jours. Pile le temps d''un tour de la Terre.'
   claims:
   - C1
   sfx: []
@@ -107,7 +107,7 @@ beats:
     kicker: LE FREIN TERRESTRE
     icon: earth
     label: ROTATION FREINÉE
-  text: 'Ce n''est pas un hasard : dès sa jeunesse, la gravité de la Terre a freiné sa rotation.'
+  text: 'Pas un hasard : dès sa jeunesse, la gravité terrestre a freiné sa rotation.'
   claims:
   - C3
   sfx: []
@@ -122,7 +122,7 @@ beats:
     kicker: VERROUILLÉE
     icon: planet
     label: TOUTES LES GRANDES LUNES
-  text: On appelle ça le verrouillage par effet de marée. Et toutes les grandes lunes le font.
+  text: C'est le verrouillage par effet de marée. Toutes les grandes lunes le font.
   claims:
   - C4
   sfx: []
@@ -139,7 +139,7 @@ beats:
     unit: '%'
     icon: moon
     caption: de sa surface, grâce à la libration
-  text: 'Petit bonus : en se balançant légèrement, elle nous laisse voir 59 % de sa surface.'
+  text: 'Bonus : en se balançant un peu, elle nous montre 59 % de sa surface.'
   claims:
   - C5
   sfx: []

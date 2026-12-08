@@ -104,7 +104,7 @@ beats:
   - C2
   sfx: []
 - id: b06
-  role: explain
+  role: payoff
   delivery:
     energy: 2
     pace: 1.0
@@ -127,7 +127,7 @@ beats:
   - C3
   sfx: []
 - id: b07
-  role: payoff
+  role: twist
   delivery:
     energy: 3
     pace: 1.0
@@ -138,7 +138,7 @@ beats:
     icon: balloon
     label: ON LIBÈRE DE L'AIR CHAUD
     color: red
-  text: Et pour redescendre ? Le pilote laisse s'échapper un peu d'air chaud par le haut.
+  text: Pour redescendre, le pilote libère un peu d'air chaud par le haut.
   claims:
   - C5
   sfx: []

@@ -36,7 +36,7 @@ virality:
     score: 10
     why: Stable.
 hooks:
-- text: En ce moment, tu tournes à 1 600 km/h. Sans rien sentir.
+- text: Tu tournes à 1 600 km/h, sans rien sentir.
   technique: changement_echelle
   visual: Terre
   claims:

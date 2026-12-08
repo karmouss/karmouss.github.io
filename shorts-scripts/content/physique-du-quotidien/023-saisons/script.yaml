@@ -34,7 +34,7 @@ beats:
     unit: millions de km
     icon: sun
     caption: le point le plus proche du Soleil
-  text: Environ 147 millions de kilomètres. Et pourtant, chez nous, c'est l'hiver.
+  text: Environ 147 millions de kilomètres. Et chez nous, c'est l'hiver.
   claims:
   - C1
   sfx: []
@@ -84,7 +84,7 @@ beats:
     kicker: TOUJOURS LE MÊME CAP
     icon: earth
     label: AXE FIXE DANS L'ESPACE
-  text: Et cet axe pointe toujours dans la même direction, tout au long de l'année.
+  text: Et cet axe garde toujours la même direction.
   claims:
   - C3
   sfx: []

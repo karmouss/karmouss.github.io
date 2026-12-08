@@ -12,7 +12,7 @@ beats:
     kicker: SANS RIEN SENTIR
     icon: earth
     tint: cold
-  text: En ce moment, tu tournes à 1 600 km/h. Sans rien sentir.
+  text: Tu tournes à 1 600 km/h, sans rien sentir.
   claims:
   - C1
   sfx:
@@ -34,7 +34,7 @@ beats:
     unit: km/h
     icon: earth
     caption: un tour complet en 24 heures
-  text: C'est la vitesse du sol à l'équateur, car la Terre fait un tour en 24 heures.
+  text: 'C''est la vitesse du sol à l''équateur : un tour complet en 24 heures.'
   claims:
   - C1
   - C2
@@ -89,7 +89,7 @@ beats:
     kicker: VITESSE CONSTANTE
     icon: gauge
     label: PAS D'À-COUP, RIEN À SENTIR
-  text: Et ce mouvement est parfaitement régulier. Or ton corps ne sent que les changements de vitesse.
+  text: Et ce mouvement est régulier. Or ton corps ne sent que les changements de vitesse.
   claims:
   - C3
   sfx: []
@@ -112,7 +112,7 @@ beats:
       label: Terre
       value: ≈ 1 600 km/h
       color: cold
-  text: 'Comme dans un avion à 800 km/h : en vol régulier, tu ne sens rien.'
+  text: 'Comme en avion à 800 km/h : en vol stable, tu ne sens rien.'
   claims:
   - C6
   - C3
@@ -128,7 +128,7 @@ beats:
     kicker: CE QU'ON SENT
     icon: stopwatch
     label: SEULEMENT LES À-COUPS
-  text: Tu ne sens pas la vitesse. Tu sentirais seulement si la Terre freinait.
+  text: Tu ne sens pas la vitesse, seulement les à-coups.
   claims:
   - C3
   sfx: []
@@ -145,7 +145,7 @@ beats:
     value: 107000
     unit: km/h
     icon: sun
-  text: Et en plus, la Terre file autour du Soleil à environ 107 000 km/h.
+  text: Et autour du Soleil, elle file à environ 107 000 km/h.
   claims:
   - C5
   sfx: []

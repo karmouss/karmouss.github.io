@@ -36,7 +36,7 @@ virality:
     score: 10
     why: Stable.
 hooks:
-- text: La Lune tourne sur elle-même. Pourtant, on voit toujours la même face.
+- text: La Lune tourne sur elle-même, mais montre toujours la même face.
   technique: paradoxe
   visual: Lune
   claims:

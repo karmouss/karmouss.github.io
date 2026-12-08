@@ -36,7 +36,7 @@ virality:
     score: 10
     why: Stable.
 hooks:
-- text: Cette sirène ne change jamais de son. Pourtant, tu l'entends changer.
+- text: Cette sirène ne change pas de son. Pourtant, tu l'entends changer.
   technique: paradoxe
   visual: ondes
   claims:

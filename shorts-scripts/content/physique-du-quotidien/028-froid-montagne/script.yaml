@@ -40,7 +40,7 @@ beats:
       label: vallée
       value: plus chaud
       color: warm
-  text: Le sommet est enneigé, alors que la vallée, plus bas, est au chaud.
+  text: Le sommet est enneigé, la vallée est au chaud.
   claims:
   - C3
   sfx: []
@@ -79,7 +79,7 @@ beats:
     - icon: cloud
       text: l'air chaud est en bas
       at: sol
-  text: 'Parce que l''air n''est presque pas chauffé par le Soleil : il est chauffé par le sol.'
+  text: Parce que l'air est surtout chauffé par le sol, pas par le Soleil.
   claims:
   - C1
   sfx: []
@@ -108,7 +108,7 @@ beats:
   - C3
   sfx: []
 - id: b06
-  role: explain
+  role: payoff
   delivery:
     energy: 2
     pace: 1.0
@@ -129,7 +129,7 @@ beats:
   - C5
   sfx: []
 - id: b07
-  role: payoff
+  role: twist
   delivery:
     energy: 3
     pace: 1.0
