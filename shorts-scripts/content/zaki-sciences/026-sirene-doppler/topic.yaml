@@ -1,0 +1,44 @@
+id: 026-sirene-doppler
+channel: zaki-sciences
+language: fr
+question: Pourquoi le son d'une sirène change-t-il quand elle passe ?
+niche: physique-du-quotidien
+status: queued
+priority: 81
+created: '2026-12-08'
+author: Claude (sujet, script, sources vérifiées en ligne)
+virality:
+  curiosity:
+    score: 9
+    why: Vécu par tous.
+  retention:
+    score: 8
+    why: Nom savant dévoilé.
+  shareability:
+    score: 8
+    why: Partageable.
+  educational:
+    score: 9
+    why: Ondes, fréquence.
+  originality:
+    score: 7
+    why: Angle « la sirène ne change pas ».
+  audience_fit:
+    score: 10
+    why: Tout public.
+  visual_feasibility:
+    score: 8
+    why: Ondes compressées.
+  economic:
+    score: 5
+    why: Evergreen.
+  durability:
+    score: 10
+    why: Stable.
+hooks:
+- text: Cette sirène ne change pas de son. Pourtant, tu l'entends changer.
+  technique: paradoxe
+  visual: ondes
+  claims:
+  - C1
+  - C2

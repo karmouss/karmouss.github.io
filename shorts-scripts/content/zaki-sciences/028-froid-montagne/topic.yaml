@@ -1,34 +1,34 @@
-id: 026-sirene-doppler
-channel: physique-du-quotidien
+id: 028-froid-montagne
+channel: zaki-sciences
 language: fr
-question: Pourquoi le son d'une sirène change-t-il quand elle passe ?
+question: Pourquoi fait-il plus froid en montagne alors qu'on est plus près du Soleil ?
 niche: physique-du-quotidien
 status: queued
-priority: 81
+priority: 80
 created: '2026-12-08'
 author: Claude (sujet, script, sources vérifiées en ligne)
 virality:
   curiosity:
     score: 9
-    why: Vécu par tous.
+    why: Paradoxe parfait.
   retention:
     score: 8
-    why: Nom savant dévoilé.
+    why: Chiffre −6,5 °C/km.
   shareability:
     score: 8
     why: Partageable.
   educational:
-    score: 9
-    why: Ondes, fréquence.
+    score: 8
+    why: Atmosphère chauffée par le sol.
   originality:
     score: 7
-    why: Angle « la sirène ne change pas ».
+    why: Angle calcul 3 000 m.
   audience_fit:
     score: 10
     why: Tout public.
   visual_feasibility:
     score: 8
-    why: Ondes compressées.
+    why: Montagne, thermomètre.
   economic:
     score: 5
     why: Evergreen.
@@ -36,9 +36,9 @@ virality:
     score: 10
     why: Stable.
 hooks:
-- text: Cette sirène ne change pas de son. Pourtant, tu l'entends changer.
+- text: Plus près du Soleil en montagne. Pourtant, il y fait plus froid.
   technique: paradoxe
-  visual: ondes
+  visual: montagne enneigée
   claims:
   - C1
-  - C2
+  - C3
